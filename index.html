@@ -104,6 +104,8 @@ body.grano:not(.czytano) .dop{opacity:1}
 .rp.r1::after,.rp.r2::after{content:"";position:absolute;bottom:0;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--bursztyn)}
 .rp.r2 b{display:block}
 .skala{margin-left:6px}
+#dol .mann{opacity:0;transform:rotate(7deg) scale(.5);transition:opacity .25s,transform .35s cubic-bezier(.3,1.6,.5,1)}
+#dol.tasma .mann{opacity:1;transform:rotate(7deg) scale(1)}
 </style></head><body>
 <svg class="defs" aria-hidden="true"><filter id="akw" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="18"/><feGaussianBlur stdDeviation=".6"/></filter></svg>
 <h1>Rymowisko</h1>
@@ -139,7 +141,7 @@ t.forEach((b,k)=>{
  b.querySelector('.ty').addEventListener('click',()=>{ const o=b.classList.toggle('open'); if(o) document.body.classList.add('czytano'); if(o&&(k!==i||pl.paused)) k===i?pl.play():graj(k); });
 });
 document.querySelectorAll('.kl').forEach(k=>k.addEventListener('click',()=>{
- document.querySelectorAll('.kl').forEach(x=>x.classList.toggle('on',x===k)); if(tryb===k.dataset.m) return; tryb=k.dataset.m;
+ document.querySelectorAll('.kl').forEach(x=>x.classList.toggle('on',x===k)); $('dol').classList.toggle('tasma',k.dataset.m==='-tasma'); if(tryb===k.dataset.m) return; tryb=k.dataset.m;
  if(i<0) return; const s=pl.currentTime, gra=!pl.paused; pl.src=plik(i); pl.load(); skocz(s); if(gra) pl.play().catch(()=>{});
 }));
 fetch('dane/linie.json').then(r=>r.json()).then(d=>{ L=d; t.forEach((b,k)=>{ const z=d[b.dataset.k];
