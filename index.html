@@ -193,7 +193,7 @@ function wers(){ if(i<0||!t[i].classList.contains('open')) return; const w=[...t
  w.forEach((e,n)=>e.classList.toggle('on',n===j)); if(j>=0&&Date.now()-ruch>4000) w[j].scrollIntoView({block:'center',behavior:'smooth'}); }
 // akwarelki przy wersie, w którym pada ich słowo; tekst się nie rusza, obrazek staje w pustym miejscu z prawej albo odpada
 const SLOWA={czerwony:[[/biedronk/i,'c1'],[/wiśni|czereśn/i,'c2'],[/\bmak\b|mak!/i,'c3'],[/malin/i,'c4'],[/róż/i,'c5'],[/arbuz/i,'c6'],[/jarzębin/i,'c7'],[/pomidor/i,'c8'],[/rumian|wstydz/i,'c9']],
- kaczka:[[/kukurydz/i,'k1'],[/ananas/i,'k2'],[/grusz/i,'k3'],[/cytryn|kwaśn/i,'k4'],[/słońc/i,'k5'],[/banan/i,'k6'],[/żółty prosi|kremem/i,'k7'],[/masło|ser/i,'k8'],[/mirabel/i,'k9']],
+ kaczka:[[/kukurydz/i,'k1'],[/ananas/i,'k2'],[/grusz/i,'k3'],[/cytryn|kwaśn/i,'k4'],[/słońc/i,'k5'],[/kaczk|dziób/i,'k7'],[/jabłk|jajk/i,'k5']],
  pomarancz:[[/morel/i,'p5'],[/tańc|tańcz/i,'p6'],[/\blis\b/i,'p2'],[/sow/i,'p8'],[/księżyc/i,'p3'],[/gwiazd|sny/i,'p9'],[/złocist|rudy/i,'p1'],[/pomarańcz/i,'p7'],[/dyni|papryk/i,'p4']]};
 function dopasuj(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.style.fontSize='23px';
  const ws=[...tk.querySelectorAll('.w')]; ws.forEach(w=>w.style.fontSize='');
@@ -204,7 +204,9 @@ function rozsyp(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) retu
  const prawa=(y0,y1)=>lin.reduce((m,[a,c,r])=>a<y1&&c>y0?Math.max(m,r):m,0);
  let dol=-1e9, z=7;
  ws.forEach((w,n)=>{ const tx=w.textContent; const tr=(SLOWA[b.dataset.k]||[]).find(([re,im])=>re.test(tx)&&(uzyte[im]||0)<2); if(!tr) return;
-  const y=lin[n][0]-4; if(y<dol+6) return; const s=58+((z=z*31%97)%5)*6, R=prawa(y,y+s), wolne=W+12-R-s-6; if(wolne<0) return;
+  const s=50+((z=z*31%97)%5)*5; let y=null,R=0,wolne=-1;
+  for(const c of [n,n+1,n-1,n+2,n-2,n+3]){ if(c<0||c>=lin.length) continue; const yy=lin[c][0]-4; if(yy<dol+6) continue; const rr=prawa(yy,yy+s), ww=W+12-rr-s-6; if(ww>=0){ y=yy; R=rr; wolne=ww; break; } }
+  if(y===null) return;
   const im=document.createElement('img'); im.className='dr'; im.alt=''; im.src='obrazki/'+tr[1]+'.png';
   im.style.cssText='left:'+(R+6+Math.min(wolne,24))+'px;top:'+y+'px;width:'+s+'px;height:'+s+'px;object-fit:contain;transform:rotate('+((z%21)-10)+'deg)';
   tk.appendChild(im); uzyte[tr[1]]=(uzyte[tr[1]]||0)+1; dol=y+s; }); }
