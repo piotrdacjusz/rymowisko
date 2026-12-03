@@ -203,7 +203,7 @@ function rozsyp(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) retu
  const W=tk.clientWidth, tb=tk.getBoundingClientRect(), ws=[...tk.querySelectorAll('.w')], uzyte={}, lin=ws.map(w=>{ const g=document.createRange(); g.selectNodeContents(w); const r=g.getBoundingClientRect(); return [r.top-tb.top,r.bottom-tb.top,r.right-tb.left]; });
  const prawa=(y0,y1)=>lin.reduce((m,[a,c,r])=>a<y1&&c>y0?Math.max(m,r):m,0);
  let dol=-1e9, z=7;
- ws.forEach((w,n)=>{ const tx=w.textContent; const tr=(SLOWA[b.dataset.k]||[]).find(([re,im])=>re.test(tx)&&(uzyte[im]||0)<2); if(!tr) return;
+ ws.forEach((w,n)=>{ const tx=w.textContent; const tr=(SLOWA[b.dataset.k]||[]).find(([re,im])=>re.test(tx)&&!uzyte[im]); if(!tr) return;
   const s=50+((z=z*31%97)%5)*5; let y=null,R=0,wolne=-1;
   for(const c of [n,n+1,n-1,n+2,n-2,n+3]){ if(c<0||c>=lin.length) continue; const yy=lin[c][0]-4; if(yy<dol+6) continue; const rr=prawa(yy,yy+s), ww=W+12-rr-s-6; if(ww>=0){ y=yy; R=rr; wolne=ww; break; } }
   if(y===null) return;

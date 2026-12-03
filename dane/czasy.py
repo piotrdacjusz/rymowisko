@@ -7,13 +7,13 @@ W = pathlib.Path(sys.argv[1])
 src = json.loads(pathlib.Path("~/Kodowanie/karaoke/dane/linie.json").expanduser().read_text())
 MAP = {"czerwony": "cz", "kaczka": "ka", "pomarancz": "po"}
 # w masterze Kaczki powtórka „No bo przeczytała…” i wtrącenie przed „Więc by mogła…” nie padają
-DROP = {"kaczka": (39, 40, 41, 42)}
+DROP = {"kaczka": (39, 40, 41, 42), "pomarancz": (16, 40)}  # Pomarańcz: refren kończy się dwoma „Tańczę…”, trzecie było nadmiarowe (Piotr 03.12)
 # ręczne poprawki (indeks po DROP → sekunda): okrzyki i wejścia, których whisper nie złapał; Pomarańcz ma tu czasy jak w Suno
 FIX = {"czerwony": {38: 137.0, 39: 139.0}, "kaczka": {6: 27.8, 37: 154.6},
        "pomarancz": {0: 13.7, 1: 17.6, 2: 21.2, 8: 43.4}}
 # nowa zwrotka / refren zaczyna się od linijki o tym indeksie → przerwa przed nią
 BR = {"czerwony": [8, 14, 22, 28, 32, 38], "kaczka": [4, 14, 18, 26, 30, 35, 41],
-      "pomarancz": [8, 17, 32, 41, 45]}
+      "pomarancz": [8, 16, 31, 39, 43]}
 norm = lambda s: re.sub(r"[^\wąćęłńóśźż]", "", s.lower())
 
 def words(f):
