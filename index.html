@@ -8,17 +8,25 @@ h1{font-size:30px;margin:0;color:#d9580f;letter-spacing:-.01em}
 p.sub{margin:4px 0 26px;color:#7a6650}
 .t{background:#fff;border-radius:14px;padding:14px 16px 12px;margin:0 0 14px;box-shadow:0 1px 3px rgba(80,40,0,.08);border-left:6px solid var(--k)}
 .t h2{font-size:19px;margin:0 0 8px}
-audio{width:100%}
+audio{width:100%;margin:6px 0 0;position:sticky;bottom:10px}
+button.t{display:block;width:100%;text-align:left;border:0;font:inherit;color:inherit;cursor:pointer}
+.t.on{outline:3px solid var(--k)}
+.st{font-size:14px;color:#7a6650}
 footer{margin-top:30px;font-size:13px;color:#9a8670}
 </style></head><body>
 <h1>Rymowisko</h1>
 <p class="sub">Piosenki dla dzieci · pierwsze trzy kolory</p>
-<div class="t" style="--k:#d62828"><h2>1. Kolor czerwony</h2><audio controls preload="none" controlslist="nodownload" src="audio/czerwony.mp3"></audio></div>
-<div class="t" style="--k:#f2c200"><h2>2. Żółta kaczka</h2><audio controls preload="none" controlslist="nodownload" src="audio/kaczka.mp3"></audio></div>
-<div class="t" style="--k:#f07c13"><h2>3. Pan Pomarańcz</h2><audio controls preload="none" controlslist="nodownload" src="audio/pomarancz.mp3"></audio></div>
+<button class="t" style="--k:#d62828" data-src="audio/czerwony.mp3"><h2>1. Kolor czerwony</h2><span class="st">▶ odtwórz</span></button>
+<button class="t" style="--k:#f2c200" data-src="audio/kaczka.mp3"><h2>2. Żółta kaczka</h2><span class="st">▶ odtwórz</span></button>
+<button class="t" style="--k:#f07c13" data-src="audio/pomarancz.mp3"><h2>3. Pan Pomarańcz</h2><span class="st">▶ odtwórz</span></button>
+<audio id="pl" controls preload="metadata" controlslist="nodownload" playsinline></audio>
 <footer>Słowa: Piotr Starzyński · nagrane w Sound&amp;Wave, grudzień 2026 · materiał do odsłuchu, prosimy nie rozpowszechniać</footer>
 <script>
-const a=[...document.querySelectorAll('audio')];
-a.forEach((x,i)=>{x.addEventListener('play',()=>a.forEach(y=>y!==x&&y.pause()));x.addEventListener('ended',()=>a[i+1]&&a[i+1].play())});
+// Jeden odtwarzacz dla wszystkich utworów: iOS gra kolejny utwór po zakończeniu tylko w tym samym elemencie audio.
+const pl=document.getElementById('pl'), t=[...document.querySelectorAll('.t')]; let i=-1;
+function graj(n){ if(n<0||n>=t.length) return; i=n; t.forEach((b,k)=>{b.classList.toggle('on',k===n);b.querySelector('.st').textContent=k===n?'♪ gra':'▶ odtwórz'});
+  pl.src=t[n].dataset.src; pl.load(); pl.play().catch(()=>{}); }
+t.forEach((b,k)=>b.addEventListener('click',()=>{ if(k===i){ pl.paused?pl.play():pl.pause(); } else graj(k); }));
+pl.addEventListener('ended',()=>graj(i+1));
 </script>
 </body></html>
