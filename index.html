@@ -113,10 +113,37 @@ body.grano:not(.czytano) .dop{opacity:1}
 .rp{width:40px;height:40px;margin-right:-8px}.rp svg{width:22px;height:22px}
 .kl.on::before{box-shadow:0 0 0 2px #69451f,0 0 8px 2px rgba(232,163,61,.8)}
 #dol .mann{width:84px;right:4px;bottom:8px}
+/* 03.12 wieczór: mały odtwarzacz, dyskretne karaoke, piosenka w jednym wierszu */
+#dol{padding:0 8px max(8px,env(safe-area-inset-bottom))}
+#dol .radio{border-radius:16px 16px 0 0;padding:8px 8px 4px;gap:2px}
+#dol .gp{width:46px;height:46px}#dol .gp svg{width:22px;height:22px}
+.sk{width:40px;height:44px}.sk svg{width:20px;height:20px}
+#dol .tytul{font-size:22px}
+#dol .pas{height:12px}
+#dol .czas{font-size:13px;margin-top:2px}
+.krow{position:relative;display:flex;align-items:center;gap:14px;padding:0 14px 8px 18px;background:#3a2f26;border:3px solid #5a4636;border-top:0;border-radius:0 0 16px 16px;box-shadow:0 8px 18px rgba(60,40,20,.3)}
+.kar,.tas{border:0;background:none;cursor:pointer;font:700 20px/1 'Caveat',cursive;color:#d9c7a6;padding:8px 0;display:flex;align-items:center;gap:7px}
+.kar::before{content:"";width:9px;height:9px;border-radius:50%;background:#7b6a50;box-shadow:inset 0 1px 2px rgba(0,0,0,.5)}
+.kar.on{color:#fff3d6}.kar.on::before{background:var(--bursztyn);box-shadow:0 0 0 2px #69451f,0 0 6px 1px rgba(232,163,61,.8)}
+.tas{display:none;font-size:16px;font-weight:500;color:#a8957a;margin-left:auto}
+#dol.kara .tas{display:flex}.tas.on{color:var(--bursztyn);text-decoration:underline}
+#dol .mann{position:absolute;right:6px;bottom:100%;width:72px;margin-bottom:-14px;pointer-events:none}
+.t{padding:8px 66px 8px 58px;margin:0 0 12px}
+.pl{left:4px;top:8px;width:44px;height:44px}.pl::after{left:12px;top:12px;width:20px;height:20px}
+.t .ty{margin-right:0}
+.t h2{font-size:30px;min-height:44px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;line-height:44px}
+.ty::before{left:-58px;right:-6px;top:-8px;bottom:-8px}
+.ob{width:58px;right:0;top:2px}
+.tekst{margin:18px 0 0 -46px}
+.dop{height:44px;margin:-8px 0 0}
+.dop span{left:84px;top:0;font-size:24px}.dop svg{left:58px;top:4px;height:42px}
+p.sub{margin-bottom:10px}
+.krow{position:static}
+#dol .mann{bottom:100%;right:14px;margin-bottom:-12px;width:70px}
 </style></head><body>
 <svg class="defs" aria-hidden="true"><filter id="akw" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="18"/><feGaussianBlur stdDeviation=".6"/></filter></svg>
 <h1>Rymowisko</h1>
-<p class="sub">Piosenki dla dzieci</p>
+<p class="sub">Miłe piosenki dla dzieci</p>
 <div class="dop"><svg viewBox="0 0 34 58" fill="none" stroke="#6b5a3e" stroke-width="2.4" stroke-linecap="round"><path d="M30 6C14 10 8 26 14 50"/><path d="M6 42l8 9 6-10"/></svg><span>Kliknij, żeby zobaczyć tekst</span></div>
 <div class="t" style="--k:#d62828" data-a="audio/czerwony" data-k="czerwony"><img class="ob" src="obrazki/czerwony.png" alt=""><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Kolor czerwony</h2></button><div class="tekst"></div></div>
 <div class="t" style="--k:#f2c200" data-a="audio/kaczka" data-k="kaczka"><img class="ob" src="obrazki/kaczka.png" alt=""><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Żółta kaczka</h2></button><div class="tekst"></div></div>
@@ -129,10 +156,7 @@ body.grano:not(.czytano) .dop{opacity:1}
    <div class="pas" id="pas"><div class="wsk" id="wsk"></div></div>
    <div class="czas"><span id="cz1">0:00</span><span id="cz2">0:00</span></div></div>
 </div>
-<div class="karaoke"><div class="kt">karaoke</div>
- <div class="klaw"><button class="kl on" data-m="">wył.</button><button class="kl" data-m="-linia">linia wokalu</button><button class="kl" data-m="-tasma">taśma profesjonalna</button></div>
- <img class="mann" src="mann.png" alt="">
-</div>
+<div class="krow"><button class="kar" id="kar">karaoke</button><button class="tas" id="tas">taśma profesjonalna</button><img class="mann" src="mann.png" alt=""></div>
 </div>
 <audio id="pl" preload="metadata" playsinline></audio>
 <footer>© Rymowisko 2026</footer>
@@ -150,10 +174,10 @@ t.forEach((b,k)=>{
  b.querySelector('.pl').addEventListener('click',()=>{ if(k===i){ pl.paused?pl.play():pl.pause(); } else graj(k); });
  b.querySelector('.ty').addEventListener('click',()=>{ const o=b.classList.toggle('open'); if(o) rozsyp(b); if(o) document.body.classList.add('czytano'); if(o&&(k!==i||pl.paused)) k===i?pl.play():graj(k); });
 });
-document.querySelectorAll('.kl').forEach(k=>k.addEventListener('click',()=>{
- document.querySelectorAll('.kl').forEach(x=>x.classList.toggle('on',x===k)); $('dol').classList.toggle('tasma',k.dataset.m==='-tasma'); if(tryb===k.dataset.m) return; tryb=k.dataset.m;
- if(i<0) return; const s=pl.currentTime, gra=!pl.paused; pl.src=plik(i); pl.load(); skocz(s); if(gra) pl.play().catch(()=>{});
-}));
+function ustaw(m){ $('kar').classList.toggle('on',m!==''); $('tas').classList.toggle('on',m==='-tasma'); $('dol').classList.toggle('kara',m!==''); $('dol').classList.toggle('tasma',m==='-tasma');
+ if(tryb===m) return; tryb=m; if(i<0) return; const s=pl.currentTime, gra=!pl.paused; pl.src=plik(i); pl.load(); skocz(s); if(gra) pl.play().catch(()=>{}); }
+$('kar').addEventListener('click',()=>ustaw(tryb===''?'-linia':''));
+$('tas').addEventListener('click',()=>ustaw(tryb==='-tasma'?'-linia':'-tasma'));
 fetch('dane/linie.json').then(r=>r.json()).then(d=>{ L=d; t.forEach((b,k)=>{ const z=d[b.dataset.k];
  const dr=DR[b.dataset.k], zw=[]; z.l.forEach(([s,x,ws],j)=>{ if(!j||z.br.includes(j)) zw.push([]); zw[zw.length-1].push('<div class="w" data-s="'+s+'">'+wiersz(x)+'</div>'); });
  b.querySelector('.tekst').innerHTML=zw.map(w=>'<div class="zw">'+w.join('')+'</div>').join('');
