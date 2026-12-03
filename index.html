@@ -140,6 +140,10 @@ body.grano:not(.czytano) .dop{opacity:1}
 p.sub{margin-bottom:10px}
 .krow{position:static}
 #dol .mann{bottom:100%;right:14px;margin-bottom:-12px;width:70px}
+/* wers w jednej linijce: tekst na całą szerokość, czcionka dopasowana do najdłuższego wersu piosenki */
+.tekst{margin-right:-58px}
+.w{white-space:nowrap}
+.w.lam{white-space:normal}
 </style></head><body>
 <svg class="defs" aria-hidden="true"><filter id="akw" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="18"/><feGaussianBlur stdDeviation=".6"/></filter></svg>
 <h1>Rymowisko</h1>
@@ -169,10 +173,10 @@ const DR={czerwony:'c1 c4 c2 c5 c3 c6 c7 c8 c9'.split(' '),kaczka:'k1 k4 k2 k5 k
 const plik=n=>t[n].dataset.a+tryb+'.mp3';
 function ikona(){ $('ik').setAttribute('d', pl.paused?'M8 5l11 7-11 7z':'M7 5h4v14H7zM13 5h4v14h-4z'); t.forEach((b,k)=>b.classList.toggle('on',k===i&&!pl.paused)); }
 function skocz(s){ if(pl.readyState>0) pl.currentTime=s; else pl.addEventListener('loadedmetadata',()=>pl.currentTime=s,{once:true}); }
-function graj(n,od){ if(n<0||n>=t.length) return; if(t.some(x=>x.classList.contains('open'))&&!t[n].classList.contains('open')){ t.forEach(x=>x.classList.remove('open')); t[n].classList.add('open'); rozsyp(t[n]); setTimeout(()=>t[n].scrollIntoView({block:'start',behavior:'smooth'}),50); } i=n; akt=-1; pl.src=plik(n); pl.load(); if(od) skocz(od); pl.play().catch(()=>{}); $('tyt').textContent=t[n].querySelector('h2').textContent; $('radio').style.setProperty('--k',getComputedStyle(t[n]).getPropertyValue('--k')); }
+function graj(n,od){ if(n<0||n>=t.length) return; if(t.some(x=>x.classList.contains('open'))&&!t[n].classList.contains('open')){ t.forEach(x=>x.classList.remove('open')); t[n].classList.add('open'); dopasuj(t[n]); rozsyp(t[n]); setTimeout(()=>t[n].scrollIntoView({block:'start',behavior:'smooth'}),50); } i=n; akt=-1; pl.src=plik(n); pl.load(); if(od) skocz(od); pl.play().catch(()=>{}); $('tyt').textContent=t[n].querySelector('h2').textContent; $('radio').style.setProperty('--k',getComputedStyle(t[n]).getPropertyValue('--k')); }
 t.forEach((b,k)=>{
  b.querySelector('.pl').addEventListener('click',()=>{ if(k===i){ pl.paused?pl.play():pl.pause(); } else graj(k); });
- b.querySelector('.ty').addEventListener('click',()=>{ const o=b.classList.toggle('open'); if(o) rozsyp(b); if(o) document.body.classList.add('czytano'); if(o&&(k!==i||pl.paused)) k===i?pl.play():graj(k); });
+ b.querySelector('.ty').addEventListener('click',()=>{ const o=b.classList.toggle('open'); if(o){ dopasuj(b); rozsyp(b); } if(o) document.body.classList.add('czytano'); if(o&&(k!==i||pl.paused)) k===i?pl.play():graj(k); });
 });
 function ustaw(m){ $('kar').classList.toggle('on',m!==''); $('tas').classList.toggle('on',m==='-tasma'); $('dol').classList.toggle('kara',m!==''); $('dol').classList.toggle('tasma',m==='-tasma');
  if(tryb===m) return; tryb=m; if(i<0) return; const s=pl.currentTime, gra=!pl.paused; pl.src=plik(i); pl.load(); skocz(s); if(gra) pl.play().catch(()=>{}); }
@@ -187,6 +191,10 @@ function wers(){ if(i<0||!t[i].classList.contains('open')) return; const w=[...t
  let j=-1; w.forEach((e,n)=>{ if(+e.dataset.s<=c) j=n; }); if(j===akt) return; akt=j;
  w.forEach((e,n)=>e.classList.toggle('on',n===j)); if(j>=0&&Date.now()-ruch>4000) w[j].scrollIntoView({block:'center',behavior:'smooth'}); }
 // akwarelki: tam, gdzie wersy zostawiają pusto z prawej; nieregularnie, ale tak samo przy każdym otwarciu
+function dopasuj(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.style.fontSize='23px';
+ const ws=[...tk.querySelectorAll('.w')]; ws.forEach(w=>w.classList.remove('lam'));
+ const W=tk.clientWidth-4, naj=Math.max(...ws.map(w=>w.scrollWidth)); const f=Math.max(18,Math.min(23,23*W/naj));
+ tk.style.fontSize=f+'px'; ws.forEach(w=>{ w.style.fontSize=''; const s=w.scrollWidth; if(s>W) w.style.fontSize=Math.max(14,f*W/s)+'px'; if(w.scrollWidth>W) w.classList.add('lam'); }); }
 function rozsyp(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.querySelectorAll('.dr').forEach(e=>e.remove());
  const dr=DR[b.dataset.k], W=tk.clientWidth, tb=tk.getBoundingClientRect(), H=tk.scrollHeight, pr=[];
  tk.querySelectorAll('.p').forEach(s=>{ for(const r of s.getClientRects()) pr.push([r.top-tb.top,r.bottom-tb.top,r.right-tb.left]); });
@@ -204,7 +212,7 @@ pl.addEventListener('timeupdate',()=>{ $('wsk').style.left=(pl.duration?100*pl.c
 pl.addEventListener('play',()=>document.body.classList.add('grano'));
 // „Rymowisko” na całą szerokość kolumny
 function napis(){ const n=document.querySelector('h1'); n.style.fontSize='100px'; n.style.display='inline-block'; const w=n.getBoundingClientRect().width; n.style.display=''; n.style.fontSize=(100*n.parentElement.clientWidth/w*0.9)+'px'; }
-document.fonts.ready.then(napis); addEventListener('load',napis); setTimeout(napis,800); addEventListener('resize',()=>{ napis(); t.forEach(x=>x.classList.contains('open')&&rozsyp(x)); });
+document.fonts.ready.then(napis); addEventListener('load',napis); setTimeout(napis,800); addEventListener('resize',()=>{ napis(); t.forEach(x=>{ if(x.classList.contains('open')){ dopasuj(x); rozsyp(x); } }); });
 new ResizeObserver(()=>{ const x=$('dol').offsetHeight+24+'px'; document.body.style.paddingBottom=x; document.documentElement.style.scrollPaddingBottom=x; }).observe($('dol'));
 let rep=0; // 0 bez powtarzania · 1 cała lista w kółko · 2 jeden utwór w kółko
 const dalej=k=>k<t.length?k:(rep===1?0:-1), wstecz=k=>k>=0?k:(rep===1?t.length-1:0);
