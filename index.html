@@ -143,7 +143,7 @@ p.sub{margin-bottom:10px}
 /* wers w jednej linijce: tekst na całą szerokość, czcionka dopasowana do najdłuższego wersu piosenki */
 .tekst{margin-right:-58px}
 .w{white-space:nowrap}
-.w.lam{white-space:normal}
+.w,.w.lam{white-space:nowrap}.w .p{display:inline}
 </style></head><body>
 <svg class="defs" aria-hidden="true"><filter id="akw" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="18"/><feGaussianBlur stdDeviation=".6"/></filter></svg>
 <h1>Rymowisko</h1>
@@ -194,7 +194,7 @@ function wers(){ if(i<0||!t[i].classList.contains('open')) return; const w=[...t
 function dopasuj(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.style.fontSize='23px';
  const ws=[...tk.querySelectorAll('.w')]; ws.forEach(w=>w.classList.remove('lam'));
  const W=tk.clientWidth-4, naj=Math.max(...ws.map(w=>w.scrollWidth)); const f=Math.max(18,Math.min(23,23*W/naj));
- tk.style.fontSize=f+'px'; ws.forEach(w=>{ w.style.fontSize=''; const s=w.scrollWidth; if(s>W) w.style.fontSize=Math.max(14,f*W/s)+'px'; if(w.scrollWidth>W) w.classList.add('lam'); }); }
+ tk.style.fontSize=f+'px'; ws.forEach(w=>{ w.style.fontSize=''; const s=w.scrollWidth; if(s>W) w.style.fontSize=Math.max(14,f*W/s)+'px'; }); }
 function rozsyp(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.querySelectorAll('.dr').forEach(e=>e.remove());
  const dr=DR[b.dataset.k], W=tk.clientWidth, tb=tk.getBoundingClientRect(), H=tk.scrollHeight, pr=[];
  tk.querySelectorAll('.p').forEach(s=>{ for(const r of s.getClientRects()) pr.push([r.top-tb.top,r.bottom-tb.top,r.right-tb.left]); });
@@ -212,6 +212,8 @@ pl.addEventListener('timeupdate',()=>{ $('wsk').style.left=(pl.duration?100*pl.c
 pl.addEventListener('play',()=>document.body.classList.add('grano'));
 // „Rymowisko” na całą szerokość kolumny
 function napis(){ const n=document.querySelector('h1'); n.style.fontSize='100px'; n.style.display='inline-block'; const w=n.getBoundingClientRect().width; n.style.display=''; n.style.fontSize=(100*n.parentElement.clientWidth/w*0.9)+'px'; }
+const odswiez=()=>{ napis(); t.forEach(x=>{ if(x.classList.contains('open')){ dopasuj(x); rozsyp(x); } }); };
+document.fonts.ready.then(odswiez); document.fonts.addEventListener('loadingdone',odswiez);
 document.fonts.ready.then(napis); addEventListener('load',napis); setTimeout(napis,800); addEventListener('resize',()=>{ napis(); t.forEach(x=>{ if(x.classList.contains('open')){ dopasuj(x); rozsyp(x); } }); });
 new ResizeObserver(()=>{ const x=$('dol').offsetHeight+24+'px'; document.body.style.paddingBottom=x; document.documentElement.style.scrollPaddingBottom=x; }).observe($('dol'));
 let rep=0; // 0 bez powtarzania · 1 cała lista w kółko · 2 jeden utwór w kółko
