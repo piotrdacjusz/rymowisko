@@ -3,163 +3,447 @@
 "l": [
 [
 9.23,
-"W małym domku z pięknej cegły"
+"W małym domku z pięknej cegły",
+[
+9.23,
+9.52,
+9.81,
+10.16,
+10.35,
+10.92
+]
 ],
 [
 11.34,
-"Mieszka Clifford pies uległy"
+"Mieszka Clifford pies uległy",
+[
+11.34,
+12.42,
+12.77,
+13.11
+]
 ],
 [
 13.66,
-"Lubi z malinami placki"
+"Lubi z malinami placki",
+[
+13.66,
+14.14,
+14.87,
+15.22
+]
 ],
 [
 15.96,
-"I dba o swój wóz strażacki"
+"I dba o swój wóz strażacki",
+[
+15.96,
+16.08,
+16.39,
+16.51,
+16.92,
+17.91
+]
 ],
 [
 18.26,
-"Zawsze zjada barszcz z papryką"
+"Zawsze zjada barszcz z papryką",
+[
+18.26,
+18.84,
+19.31,
+19.69,
+19.81
+]
 ],
 [
 20.52,
-"Róż czerwonych kupił tysiąc"
+"Róż czerwonych kupił tysiąc",
+[
+20.52,
+21.37,
+21.72,
+22.2
+]
 ],
 [
 22.84,
-"A gdy zmruży ócz rubin"
+"A gdy zmruży ócz rubin",
+[
+22.84,
+22.96,
+23.28,
+23.92,
+24.24
+]
 ],
 [
 24.82,
-"Śni mu się zygzak McQueen"
+"Śni mu się zygzak McQueen",
+[
+24.82,
+25.22,
+25.49,
+25.92,
+26.52
+]
 ],
 [
 27.24,
-"Mój ulubiony to kolor czerwony"
+"Mój ulubiony to kolor czerwony",
+[
+27.24,
+29.61,
+29.96,
+30.25,
+31.85
+]
 ],
 [
 32.2,
-"Patrz na wszystkie strony to kolor czerwony"
+"Patrz na wszystkie strony to kolor czerwony",
+[
+32.2,
+32.69,
+33.43,
+33.78,
+34.4,
+34.71,
+36.39
+]
 ],
 [
 37.28,
-"Truskawka, Arbuz, Ketchup, Rak"
+"Truskawka, Arbuz, Ketchup, Rak",
+[
+37.28,
+37.56,
+38.08,
+38.85
+]
 ],
 [
 39.18,
-"Pomidor, biedronka, czereśnia i mak"
+"Pomidor, biedronka, czereśnia i mak",
+[
+39.18,
+39.81,
+40.58,
+41.21,
+41.33
+]
 ],
 [
 41.5,
-"Mój ulubiony jest kolor czerwony"
+"Mój ulubiony jest kolor czerwony",
+[
+41.5,
+43.27,
+43.62,
+44.15,
+45.55
+]
 ],
 [
 45.9,
-"Patrz na wszystkie strony to kolor czerwony"
+"Patrz na wszystkie strony to kolor czerwony",
+[
+45.9,
+46.41,
+47.19,
+47.54,
+48.18,
+49.05,
+50.47
+]
 ],
 [
 50.67,
-"Kapturek zakłada płaszczyk"
+"Kapturek zakłada płaszczyk",
+[
+50.67,
+53.75,
+54.1
+]
 ],
 [
 55.44,
-"Bordo rower z sobą taszczy"
+"Bordo rower z sobą taszczy",
+[
+55.44,
+55.72,
+56.0,
+56.12,
+56.42
+]
 ],
 [
 57.06,
-"Jedzie. STOP. światło czerwone"
+"Jedzie. STOP. światło czerwone",
+[
+57.06,
+57.6,
+57.96,
+58.59
+]
 ],
 [
 59.32,
-"Czeka grzecznie na zielone"
+"Czeka grzecznie na zielone",
+[
+59.32,
+60.33,
+60.68,
+60.88
+]
 ],
 [
 61.62,
-"A w koszyku dla babuni"
+"A w koszyku dla babuni",
+[
+61.62,
+61.74,
+62.36,
+62.71,
+63.08
+]
 ],
 [
 63.86,
-"wiśnie i rzodkiewek tuzin"
+"wiśnie i rzodkiewek tuzin",
+[
+63.86,
+64.51,
+64.63,
+65.87
+]
 ],
 [
 66.22,
-"Na korale jarzębina"
+"Na korale jarzębina",
+[
+66.22,
+66.48,
+68.11
+]
 ],
 [
 68.46,
-"I butelka z jeżyn wina"
+"I butelka z jeżyn wina",
+[
+68.46,
+69.15,
+69.5,
+69.63,
+70.28
+]
 ],
 [
 70.84,
-"Mój ulubiony to kolor czerwony"
+"Mój ulubiony to kolor czerwony",
+[
+70.84,
+73.03,
+73.38,
+73.68,
+75.29
+]
 ],
 [
 75.64,
-"Patrz na wszystkie strony to kolor czerwony"
+"Patrz na wszystkie strony to kolor czerwony",
+[
+75.64,
+76.14,
+76.91,
+77.26,
+77.9,
+78.2,
+79.81
+]
 ],
 [
 80.76,
-"Truskawka, Arbuz, Ketchup, Rak"
+"Truskawka, Arbuz, Ketchup, Rak",
+[
+80.76,
+81.04,
+81.6,
+82.33
+]
 ],
 [
 82.62,
-"Pomidor, biedronka, czereśnia i mak"
+"Pomidor, biedronka, czereśnia i mak",
+[
+82.62,
+83.22,
+83.94,
+84.53,
+84.65
+]
 ],
 [
 84.9,
-"Mój ulubiony jest kolor czerwony"
+"Mój ulubiony jest kolor czerwony",
+[
+84.9,
+86.71,
+87.06,
+87.22,
+87.42
+]
 ],
 [
 89.32,
-"Patrz na wszystkie strony to kolor czerwony"
+"Patrz na wszystkie strony to kolor czerwony",
+[
+89.32,
+89.83,
+90.62,
+90.97,
+91.62,
+92.5,
+93.93
+]
 ],
 [
 95.98,
-"Gdy się długo śmieje - policzki rumiane"
+"Gdy się długo śmieje - policzki rumiane",
+[
+95.98,
+96.19,
+96.54,
+97.97,
+98.36,
+98.75,
+99.13
+]
 ],
 [
 100.58,
-"Gdy na dworze mróz - Rudolfa mam nos"
+"Gdy na dworze mróz - Rudolfa mam nos",
+[
+100.58,
+101.03,
+101.88,
+102.23,
+102.96,
+103.69,
+104.04,
+104.54
+]
 ],
 [
 105.06,
-"Gdy się bardzo wstydzę uszy mam ceglane"
+"Gdy się bardzo wstydzę uszy mam ceglane",
+[
+105.06,
+105.42,
+105.79,
+107.09,
+108.14,
+108.55,
+108.86
+]
 ],
 [
 109.62,
-"Spalam raka na buraka z pomidorów sos!"
+"Spalam raka na buraka z pomidorów sos!",
+[
+109.62,
+110.37,
+110.86,
+111.11,
+111.88,
+113.23,
+113.75
+]
 ],
 [
 114.28,
-"Mój ulubiony to kolor czerwony"
+"Mój ulubiony to kolor czerwony",
+[
+114.28,
+116.45,
+116.8,
+117.1,
+118.73
+]
 ],
 [
 119.08,
-"Patrz na wszystkie strony to kolor czerwony"
+"Patrz na wszystkie strony to kolor czerwony",
+[
+119.08,
+119.56,
+120.29,
+120.64,
+121.26,
+121.58,
+123.31
+]
 ],
 [
 124.31,
-"Truskawka, Arbuz, Ketchup, Rak"
+"Truskawka, Arbuz, Ketchup, Rak",
+[
+124.31,
+124.59,
+125.18,
+125.82
+]
 ],
 [
 126.04,
-"Pomidor, biedronka, czereśnia i mak"
+"Pomidor, biedronka, czereśnia i mak",
+[
+126.04,
+126.67,
+127.44,
+128.07,
+128.19
+]
 ],
 [
 128.36,
-"Mój ulubiony jest kolor czerwony"
+"Mój ulubiony jest kolor czerwony",
+[
+128.36,
+130.17,
+130.52,
+131.05,
+132.45
+]
 ],
 [
 132.8,
-"Patrz na wszystkie strony to kolor czerwony"
+"Patrz na wszystkie strony to kolor czerwony",
+[
+132.8,
+133.3,
+134.06,
+134.41,
+135.04,
+135.91,
+136.12
+]
 ],
 [
 137.0,
-"Truskawka, mak!"
+"Truskawka, mak!",
+[
+137.0,
+137.72
+]
 ],
 [
 139.0,
-"Kolor czerwony!"
+"Kolor czerwony!",
+[
+139.0,
+139.72
+]
 ]
 ],
 "br": [
@@ -175,199 +459,589 @@
 "l": [
 [
 8.41,
-"Żółta kaczko, co tam jesz?"
+"Żółta kaczko, co tam jesz?",
+[
+8.41,
+8.72,
+9.07,
+9.25,
+9.58
+]
 ],
 [
 10.78,
-"Pewnie jakąś żółtą rzecz!"
+"Pewnie jakąś żółtą rzecz!",
+[
+10.78,
+11.6,
+12.41,
+13.27
+]
 ],
 [
 13.62,
-"Żółta kaczko, zjadasz co?"
+"Żółta kaczko, zjadasz co?",
+[
+13.62,
+14.84,
+15.69,
+16.04
+]
 ],
 [
 17.36,
-"Wszystko, co jest na żół-to!"
+"Wszystko, co jest na żół-to!",
+[
+17.36,
+18.03,
+18.41,
+19.02,
+19.85
+]
 ],
 [
 21.04,
-"Kukurydzę! Się nie wstydzę. Wcina"
+"Kukurydzę! Się nie wstydzę. Wcina",
+[
+21.04,
+21.32,
+21.6,
+22.85,
+23.2
+]
 ],
 [
 23.71,
-"żółte ziarna szybko, prosto z pola naprzeciwko."
+"żółte ziarna szybko, prosto z pola naprzeciwko.",
+[
+23.71,
+24.21,
+24.82,
+25.48,
+25.94,
+26.06,
+26.85
+]
 ],
 [
 27.8,
-"Ananasa! Pełna klasa. Złote plastry"
+"Ananasa! Pełna klasa. Złote plastry",
+[
+27.8,
+28.34,
+28.88,
+29.42,
+29.96
+]
 ],
 [
 31.09,
-"prosto z puszki zapełniają kacze brzuszki."
+"prosto z puszki zapełniają kacze brzuszki.",
+[
+31.09,
+31.62,
+31.74,
+32.77,
+33.12,
+33.54
+]
 ],
 [
 34.24,
-"Z jagieł kasza! Dobra nasza. W brzuchu"
+"Z jagieł kasza! Dobra nasza. W brzuchu",
+[
+34.24,
+35.86,
+36.03,
+36.21,
+36.85,
+37.52,
+37.64
+]
 ],
 [
 38.32,
-"szybko napęcznieje. Kaczkę syci i ogrzeje."
+"szybko napęcznieje. Kaczkę syci i ogrzeje.",
+[
+38.32,
+39.69,
+40.04,
+40.53,
+40.86,
+40.98
+]
 ],
 [
 42.58,
-"Mirabelka! Radość wielka. Kiedy robi"
+"Mirabelka! Radość wielka. Kiedy robi",
+[
+42.58,
+42.86,
+43.55,
+44.3,
+44.75
+]
 ],
 [
 45.14,
-"się dojrzała spada z drzewa pyszna cała."
+"się dojrzała spada z drzewa pyszna cała.",
+[
+45.14,
+45.93,
+46.28,
+46.72,
+46.84,
+47.36,
+47.9
+]
 ],
 [
 48.3,
-"Żółte jabłka, żółtka jajka, żółta gruszka"
+"Żółte jabłka, żółtka jajka, żółta gruszka",
+[
+48.3,
+49.39,
+49.74,
+50.4,
+51.04,
+52.43
+]
 ],
 [
 53.5,
-"Wszystko leci wprost do brzuszka"
+"Wszystko leci wprost do brzuszka",
+[
+53.5,
+53.78,
+54.28,
+55.02,
+55.95
+]
 ],
 [
 57.9,
-"Żółta kaczko, co tam jesz?"
+"Żółta kaczko, co tam jesz?",
+[
+57.9,
+58.11,
+58.46,
+58.79,
+59.29
+]
 ],
 [
 60.6,
-"Pewnie jakąś żółtą rzecz!"
+"Pewnie jakąś żółtą rzecz!",
+[
+60.6,
+61.34,
+62.29,
+63.15
+]
 ],
 [
 63.5,
-"Żółta kaczko, zjadasz co?"
+"Żółta kaczko, zjadasz co?",
+[
+63.5,
+64.72,
+65.57,
+65.92
+]
 ],
 [
 67.2,
-"Wszystko, co jest na żół-to!"
+"Wszystko, co jest na żół-to!",
+[
+67.2,
+67.95,
+68.25,
+68.88,
+69.71
+]
 ],
 [
 70.06,
-"Kaczka zjadła drugie danie i kolację i śniadanie"
+"Kaczka zjadła drugie danie i kolację i śniadanie",
+[
+70.06,
+70.55,
+71.1,
+71.52,
+72.0,
+72.62,
+72.97,
+73.09
+]
 ],
 [
 73.8,
-"Czas na deser, zje go mało, żeby w brzuchu nie bolało"
+"Czas na deser, zje go mało, żeby w brzuchu nie bolało",
+[
+73.8,
+74.08,
+74.22,
+74.44,
+74.67,
+74.98,
+75.44,
+75.74,
+75.86,
+76.33,
+76.56
+]
 ],
 [
 77.1,
-"Może miodu? Zje go z głodu. Hyc łyżeczka do dziubeczka."
+"Może miodu? Zje go z głodu. Hyc łyżeczka do dziubeczka.",
+[
+77.1,
+77.4,
+77.57,
+77.74,
+77.91,
+78.28,
+78.62,
+78.95,
+79.6,
+79.76
+]
 ],
 [
 80.62,
-"Naleśniki z dobrym dżemem. Później rurka z żółtym kremem."
+"Naleśniki z dobrym dżemem. Później rurka z żółtym kremem.",
+[
+80.62,
+81.25,
+81.37,
+81.74,
+82.2,
+82.64,
+82.96,
+83.08,
+83.4
+]
 ],
 [
 83.92,
-"Popcorn, chałwa, miękkie masło, frytki, lody - słodkie ciasto."
+"Popcorn, chałwa, miękkie masło, frytki, lody - słodkie ciasto.",
+[
+83.92,
+84.52,
+85.04,
+85.49,
+86.03,
+86.47,
+86.63,
+86.8,
+87.19
+]
 ],
 [
 87.77,
-"Trzy biszkopty, pączek z lukrem, budyń, z kukurydzy chrupki"
+"Trzy biszkopty, pączek z lukrem, budyń, z kukurydzy chrupki",
+[
+87.77,
+88.05,
+88.6,
+88.96,
+89.08,
+89.51,
+89.82,
+89.94,
+90.66
+]
 ],
 [
 91.16,
-"Rety, nic już nie zostało…"
+"Rety, nic już nie zostało…",
+[
+91.16,
+91.44,
+91.7,
+91.96,
+92.24
+]
 ],
 [
 95.84,
-"Kaczko, miałaś ich zjeść mało..."
+"Kaczko, miałaś ich zjeść mało...",
+[
+95.84,
+95.96,
+96.4,
+96.9,
+97.69
+]
 ],
 [
 98.4,
-"Żółta kaczko, co tam jesz?"
+"Żółta kaczko, co tam jesz?",
+[
+98.4,
+100.08,
+100.43,
+100.73,
+102.03
+]
 ],
 [
 102.92,
-"Pewnie jakąś żółtą rzecz!"
+"Pewnie jakąś żółtą rzecz!",
+[
+102.92,
+103.79,
+104.14,
+105.39
+]
 ],
 [
 105.74,
-"Żółta kaczko, zjadasz co?"
+"Żółta kaczko, zjadasz co?",
+[
+105.74,
+106.96,
+107.81,
+108.16
+]
 ],
 [
 109.56,
-"Wszystko, co jest na żół-to!"
+"Wszystko, co jest na żół-to!",
+[
+109.56,
+110.15,
+110.6,
+111.14,
+111.97
+]
 ],
 [
 112.83,
-"Dziób szeroko jest otwarty, bo głód kaczki to nie żarty"
+"Dziób szeroko jest otwarty, bo głód kaczki to nie żarty",
+[
+112.83,
+113.11,
+113.86,
+115.09,
+115.44,
+115.7,
+116.69,
+117.04,
+117.37,
+118.37
+]
 ],
 [
 120.15,
-"Zjadła wszystkie swe desery, teraz chodzi na spacery"
+"Zjadła wszystkie swe desery, teraz chodzi na spacery",
+[
+120.15,
+120.36,
+120.71,
+121.61,
+122.66,
+123.59,
+123.94,
+125.23
+]
 ],
 [
 125.58,
-"I o żółty prosi chleb... Żółty chleb?"
+"I o żółty prosi chleb... Żółty chleb?",
+[
+125.58,
+125.75,
+126.49,
+126.84,
+128.13,
+128.48,
+129.79
+]
 ],
 [
 130.58,
-"Na pewno nie"
+"Na pewno nie",
+[
+130.58,
+131.07,
+131.42
+]
 ],
 [
 133.12,
-"Kaczka chleba jeść nie może, choćby w żółtym był kolorze"
+"Kaczka chleba jeść nie może, choćby w żółtym był kolorze",
+[
+133.12,
+133.33,
+133.68,
+134.32,
+134.8,
+136.15,
+136.5,
+137.27,
+137.62,
+138.97
+]
 ],
 [
 139.32,
-"A czy wiecie, czemu kaczka zjada tylko żółte rzeczy?"
+"A czy wiecie, czemu kaczka zjada tylko żółte rzeczy?",
+[
+139.32,
+140.11,
+142.2,
+142.55,
+143.72,
+144.07,
+144.76,
+145.41,
+146.89
+]
 ],
 [
 148.2,
-"Czemu tylko kolor słońca i cebuli głód jej leczy?"
+"Czemu tylko kolor słońca i cebuli głód jej leczy?",
+[
+148.2,
+148.85,
+149.2,
+150.52,
+150.87,
+151.5,
+151.85,
+152.42,
+153.65
+]
 ],
 [
 154.6,
-"No bo przeczytała gdzieś"
+"No bo przeczytała gdzieś",
+[
+154.6,
+155.17,
+155.74,
+156.31
+]
 ],
 [
 158.15,
-"że się stajesz tym, co jesz"
+"że się stajesz tym, co jesz",
+[
+158.15,
+158.44,
+159.55,
+160.36,
+160.71,
+160.99
+]
 ],
 [
 161.68,
-"Więc by mogła żółtą być"
+"Więc by mogła żółtą być",
+[
+161.68,
+162.01,
+162.56,
+163.22,
+163.97
+]
 ],
 [
 164.73,
-"Je na żółto - więcej nic!"
+"Je na żółto - więcej nic!",
+[
+164.73,
+165.03,
+166.08,
+166.25,
+166.43,
+167.65
+]
 ],
 [
 168.0,
-"Żółta kaczko, co tam jesz?"
+"Żółta kaczko, co tam jesz?",
+[
+168.0,
+169.27,
+169.62,
+169.87,
+170.97
+]
 ],
 [
 172.33,
-"Pewnie jakąś żółtą rzecz!"
+"Pewnie jakąś żółtą rzecz!",
+[
+172.33,
+172.61,
+173.59,
+174.47
+]
 ],
 [
 174.82,
-"Żółta kaczko, zjadasz co?"
+"Żółta kaczko, zjadasz co?",
+[
+174.82,
+176.04,
+176.89,
+177.24
+]
 ],
 [
 178.54,
-"Wszystko, co jest na żół-to!"
+"Wszystko, co jest na żół-to!",
+[
+178.54,
+179.19,
+179.59,
+180.16,
+181.27
+]
 ],
 [
 181.62,
-"Żółta kaczko, co tam jesz?"
+"Żółta kaczko, co tam jesz?",
+[
+181.62,
+182.83,
+183.18,
+183.42,
+184.45
+]
 ],
 [
 185.14,
-"Pewnie jakąś żółtą rzecz!"
+"Pewnie jakąś żółtą rzecz!",
+[
+185.14,
+185.41,
+185.92,
+186.42
+]
 ],
 [
 189.85,
-"Żółta kaczko, zjadasz co?"
+"Żółta kaczko, zjadasz co?",
+[
+189.85,
+189.97,
+190.1,
+191.07
+]
 ],
 [
 194.56,
-"Wszystko, co jest na żół-to!"
+"Wszystko, co jest na żół-to!",
+[
+194.56,
+194.81,
+195.05,
+195.4,
+197.07
+]
 ]
 ],
 "br": [
@@ -384,223 +1058,584 @@
 "l": [
 [
 13.7,
-"W świecie dyni i papryki"
+"W świecie dyni i papryki",
+[
+13.7,
+14.24,
+14.78,
+15.32,
+15.86
+]
 ],
 [
 17.6,
-"Gdzie wiewiórka je morele"
+"Gdzie wiewiórka je morele",
+[
+17.6,
+18.17,
+18.74,
+19.31
+]
 ],
 [
 21.2,
-"Gdzie śpiewają wszystkie smyki"
+"Gdzie śpiewają wszystkie smyki",
+[
+21.2,
+21.77,
+22.34,
+22.91
+]
 ],
 [
 24.92,
-"Zawsze ktoś się głośno śmieje"
+"Zawsze ktoś się głośno śmieje",
+[
+24.92,
+25.2,
+25.73,
+26.13,
+27.81
+]
 ],
 [
 28.82,
-"Kto to taki?"
+"Kto to taki?",
+[
+28.82,
+29.06,
+29.22
+]
 ],
 [
 30.26,
-"Pan Pomarańcz!"
+"Pan Pomarańcz!",
+[
+30.26,
+31.55
+]
 ],
 [
 32.79,
-"Nosi bursztynową czapkę"
+"Nosi bursztynową czapkę",
+[
+32.79,
+33.95,
+34.97
+]
 ],
 [
 35.32,
-"I na tańce ma dziś chrapkę"
+"I na tańce ma dziś chrapkę",
+[
+35.32,
+35.64,
+37.57,
+38.55,
+39.39,
+40.89
+]
 ],
 [
 43.4,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+43.4,
+43.8,
+44.21,
+44.62
+]
 ],
 [
 45.17,
-"Od Wrocławia po Komańczę"
+"Od Wrocławia po Komańczę",
+[
+45.17,
+45.45,
+46.21,
+46.38
+]
 ],
 [
 47.12,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+47.12,
+47.56,
+47.68,
+48.49
+]
 ],
 [
 48.84,
-"Robię hop jak na skakance"
+"Robię hop jak na skakance",
+[
+48.84,
+49.27,
+49.53,
+49.79,
+49.96
+]
 ],
 [
 50.72,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+50.72,
+51.17,
+51.29,
+52.15
+]
 ],
 [
 52.5,
-"Skaczę tak jak na dmuchańce"
+"Skaczę tak jak na dmuchańce",
+[
+52.5,
+52.96,
+53.2,
+53.44,
+53.6
+]
 ],
 [
 54.34,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+54.34,
+55.09,
+55.21,
+56.95
+]
 ],
 [
 58.04,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+58.04,
+58.32,
+59.01,
+59.52
+]
 ],
 [
 60.18,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+60.18,
+60.68,
+61.18,
+61.67
+]
 ],
 [
 62.32,
-"Tygrys chwyta złotą rybkę"
+"Tygrys chwyta złotą rybkę",
+[
+62.32,
+62.53,
+62.88,
+63.33
+]
 ],
 [
 63.82,
-"By ją wziąć na tango szybkie"
+"By ją wziąć na tango szybkie",
+[
+63.82,
+63.99,
+64.16,
+64.58,
+64.75,
+65.24
+]
 ],
 [
 65.66,
-"Lis pod łapę z rudym kotem"
+"Lis pod łapę z rudym kotem",
+[
+65.66,
+65.92,
+66.18,
+66.51,
+66.63,
+67.02
+]
 ],
 [
 67.48,
-"W kącie trudnią się fokstrotem"
+"W kącie trudnią się fokstrotem",
+[
+67.48,
+67.6,
+67.9,
+68.4,
+68.61
+]
 ],
 [
 69.38,
-"Orangutan wraz z tukanem"
+"Orangutan wraz z tukanem",
+[
+69.38,
+70.13,
+70.46,
+70.58
+]
 ],
 [
 71.16,
-"Tupią w rytmie za kankanem"
+"Tupią w rytmie za kankanem",
+[
+71.16,
+71.61,
+71.73,
+72.16,
+72.63
+]
 ],
 [
 73.51,
-"Kogutowi żadna kura"
+"Kogutowi żadna kura",
+[
+73.51,
+73.79,
+74.3
+]
 ],
 [
 74.76,
-"Nie odmówi też mazura"
+"Nie odmówi też mazura",
+[
+74.76,
+75.07,
+75.67,
+75.98
+]
 ],
 [
 76.62,
-"A pomarańczowa beza"
+"A pomarańczowa beza",
+[
+76.62,
+78.48,
+78.83
+]
 ],
 [
 79.56,
-"Dyga na trzy poloneza"
+"Dyga na trzy poloneza",
+[
+79.56,
+80.1,
+80.37,
+81.11
+]
 ],
 [
 82.18,
-"Kto prowadzi?"
+"Kto prowadzi?",
+[
+82.18,
+82.76
+]
 ],
 [
 83.49,
-"Kto prowadzi?"
+"Kto prowadzi?",
+[
+83.49,
+84.07
+]
 ],
 [
 84.8,
-"Pan Pomarańcz!"
+"Pan Pomarańcz!",
+[
+84.8,
+86.11
+]
 ],
 [
 87.55,
-"Marynarka morelowa"
+"Marynarka morelowa",
+[
+87.55,
+89.49
+]
 ],
 [
 90.3,
-"Już na tańce jest gotowa"
+"Już na tańce jest gotowa",
+[
+90.3,
+90.58,
+91.99,
+93.23,
+95.45
+]
 ],
 [
 96.6,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+96.6,
+96.88,
+97.61,
+99.47
+]
 ],
 [
 99.71,
-"Od Wrocławia po Komańczę"
+"Od Wrocławia po Komańczę",
+[
+99.71,
+99.99,
+100.74,
+100.91
+]
 ],
 [
 101.64,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+101.64,
+102.08,
+102.2,
+102.67
+]
 ],
 [
 103.38,
-"Robię hop jak na skakance"
+"Robię hop jak na skakance",
+[
+103.38,
+103.81,
+104.07,
+104.33,
+104.5
+]
 ],
 [
 105.24,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+105.24,
+105.69,
+105.81,
+106.29
+]
 ],
 [
 107.06,
-"Skaczę tak jak na dmuchańce"
+"Skaczę tak jak na dmuchańce",
+[
+107.06,
+107.52,
+107.76,
+108.0,
+108.16
+]
 ],
 [
 108.9,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+108.9,
+109.68,
+109.81,
+111.57
+]
 ],
 [
 112.62,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+112.62,
+112.9,
+113.57,
+113.77
+]
 ],
 [
 114.11,
-"Tańczę z Panem pomarańczem"
+"Tańczę z Panem pomarańczem",
+[
+114.11,
+114.44,
+114.78,
+115.11
+]
 ],
 [
 115.6,
-"A gdy zmęczą się zwierzęta, bo od tańców boli pięta"
+"A gdy zmęczą się zwierzęta, bo od tańców boli pięta",
+[
+115.6,
+115.72,
+116.02,
+116.64,
+117.78,
+118.13,
+118.3,
+118.47,
+118.97,
+119.3
+]
 ],
 [
 119.92,
-"Kiedy rudy, marchewkowy, morelowy i złocisty"
+"Kiedy rudy, marchewkowy, morelowy i złocisty",
+[
+119.92,
+120.33,
+121.53,
+121.88,
+122.54,
+123.18
+]
 ],
 [
 123.53,
-"Każdy westchnie, siądzie, legnie, jęknie, stęknie"
+"Każdy westchnie, siądzie, legnie, jęknie, stęknie",
+[
+123.53,
+124.47,
+124.82,
+125.58,
+126.27,
+126.95
+]
 ],
 [
 127.71,
-"Światło schodzi w dół, świat się staje mglisty"
+"Światło schodzi w dół, świat się staje mglisty",
+[
+127.71,
+128.31,
+128.91,
+129.03,
+129.41,
+129.84,
+130.1,
+131.23
+]
 ],
 [
 134.58,
-"Bursztynowa czapka za górą się chowa"
+"Bursztynowa czapka za górą się chowa",
+[
+134.58,
+134.86,
+135.5,
+135.68,
+136.04,
+136.31
+]
 ],
 [
 137.46,
-"Zmierzch jest tutaj z nami, pohukuje sowa"
+"Zmierzch jest tutaj z nami, pohukuje sowa",
+[
+137.46,
+137.65,
+137.96,
+138.34,
+138.46,
+139.49,
+140.33
+]
 ],
 [
 141.14,
-"Długie cienie, z zimna drżenie"
+"Długie cienie, z zimna drżenie",
+[
+141.14,
+142.04,
+142.21,
+142.39,
+143.95
+]
 ],
 [
 144.82,
-"Kolor blednie, cicho sza"
+"Kolor blednie, cicho sza",
+[
+144.82,
+145.85,
+147.41,
+147.53
+]
 ],
 [
 149.08,
-"Pan Pomarańcz gaśnie"
+"Pan Pomarańcz gaśnie",
+[
+149.08,
+149.36,
+151.31
+]
 ],
 [
 152.72,
-"Nastał koniec dnia"
+"Nastał koniec dnia",
+[
+152.72,
+153.0,
+154.65
+]
 ],
 [
 155.62,
-"Więc to było słońce! Pomarańcz śpi już"
+"Więc to było słońce! Pomarańcz śpi już",
+[
+155.62,
+155.74,
+155.86,
+156.93,
+157.4,
+158.05,
+158.3
+]
 ],
 [
 159.32,
-"Zamykamy oczy, sen jest już tuż tuż"
+"Zamykamy oczy, sen jest już tuż tuż",
+[
+159.32,
+160.43,
+160.78,
+161.03,
+161.36,
+161.61,
+162.01
+]
 ],
 [
 162.88,
-"A w granacie nieba Srebrny Księżyc świeci"
+"A w granacie nieba Srebrny Księżyc świeci",
+[
+162.88,
+163.0,
+163.54,
+163.89,
+164.6,
+165.16,
+165.72
+]
 ],
 [
 166.47,
-"Pan Pomarańcz śle dobre sny dla dzieci"
+"Pan Pomarańcz śle dobre sny dla dzieci",
+[
+166.47,
+167.51,
+167.86,
+169.76,
+169.88,
+170.0,
+170.12
+]
 ]
 ],
 "br": [

@@ -63,6 +63,36 @@ for f, k in MAP.items():
             print("  brak:", f, l)
     for n, t in FIX.get(f, {}).items():
         out[n][0] = t
+    # czasy słów pod skaczącą kropkę: z whispera, brakujące rozłożone równo, przycięte do granic linijki
+    for i, l in enumerate(out):
+        st = l[0]; nx = out[i + 1][0] if i + 1 < len(out) else st + 4
+        tok = l[1].split(); idx = [n for n, (li, _) in enumerate(lw) if li == i]
+        ws = [None] * len(tok)
+        if i not in FIX.get(f, {}):
+            k = 0
+            for w in range(len(tok)):
+                if norm(tok[w]):
+                    n = idx[k]; k += 1
+                    if n in hit:
+                        _, a0, e0 = ww[hit[n]]
+                        ws[w] = a0 if e0 - a0 < 0.8 else e0 - 0.35
+        ws[0] = st
+        end = min(nx - 0.15, st + 0.42 * len(tok) + 0.6)
+        last = st
+        for w in range(1, len(tok)):
+            if ws[w] is not None and not (last < ws[w] < nx):
+                ws[w] = None
+            if ws[w] is not None:
+                last = ws[w]
+        for w in range(1, len(tok)):
+            if ws[w] is None:
+                j = next((q for q in range(w + 1, len(tok)) if ws[q] is not None), None)
+                b = ws[j] if j is not None else end
+                n = (j if j is not None else len(tok)) - w + 1
+                ws[w] = ws[w - 1] + (b - ws[w - 1]) / n
+        for w in range(1, len(tok)):
+            ws[w] = max(ws[w], ws[w - 1] + 0.12)
+        l.append([round(x, 2) for x in ws])
     res[f] = {"l": out, "br": BR[f]}
     print(f, len(out), "linijek,", sum(1 for _ in hit), "/", len(lw), "słów dopasowanych")
 (D / "linie.json").write_text(json.dumps(res, ensure_ascii=False, indent=0))
