@@ -18,24 +18,51 @@ p.sub{margin:10px 0 26px;font:500 24px 'Caveat',cursive;color:#6b5a3e}
 .st{font-size:18px;color:#6b5a3e}
 .t.on::before{opacity:.45}
 .t.on .st{color:var(--atrament)}
-audio{width:100%;position:sticky;bottom:12px;margin-top:10px;filter:sepia(.35)}
+
 footer{margin-top:34px;font:500 20px 'Caveat',cursive;color:#7d6c50}
 svg.defs{position:absolute;width:0;height:0}
+.t{padding:26px 22px 24px 84px}
+.t h2{font-size:42px}
+.t::after{left:16px;width:52px;height:52px;margin-top:-26px}
+.t .gr{display:none}
+.t{--play:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23fffef4' d='M8 5l11 7-11 7z'/></svg>")}
+.t h2::before{content:"";position:absolute;left:30px;top:50%;width:24px;height:24px;margin-top:-12px;background:var(--play) center/contain no-repeat;z-index:1}
+.t.on h2::before{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23fffef4' d='M7 5h4v14H7zM13 5h4v14h-4z'/></svg>") center/contain no-repeat}
+.hint{display:inline-block;margin-top:6px;font:700 22px 'Caveat',cursive;color:var(--atrament);background:rgba(232,163,61,.35);padding:0 10px;border-radius:30% 40% 35% 45%/60% 50% 55% 45%}
+.radio{--k:var(--bursztyn);position:sticky;bottom:12px;margin-top:22px;display:flex;align-items:center;gap:14px;padding:14px 16px;background:#3a2f26;color:#fdf3dc;border-radius:18px;box-shadow:0 6px 0 #241c16,0 10px 22px rgba(60,40,20,.35);border:3px solid #5a4636}
+.gp{flex:none;width:58px;height:58px;border-radius:50%;border:0;background:radial-gradient(circle at 35% 30%,#f6c56e,var(--bursztyn) 60%,#b97a22);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25),0 3px 0 #241c16;cursor:pointer}
+.gp svg{width:26px;height:26px;fill:#3a2f26}
+.skala{flex:1;min-width:0}
+.tytul{font:700 26px/1 'Caveat',cursive;color:#fff3d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:8px}
+.pas{position:relative;height:16px;border-radius:4px;background:repeating-linear-gradient(90deg,#fdf3dc 0 1px,transparent 1px 12px) bottom/100% 7px no-repeat,#2a221c;cursor:pointer}
+.wsk{position:absolute;top:-2px;bottom:-2px;width:3px;margin-left:-1px;background:var(--k);box-shadow:0 0 6px var(--k);border-radius:2px;left:0}
+.czas{display:flex;justify-content:space-between;font:16px 'Patrick Hand',sans-serif;color:#d9c7a6;margin-top:4px}
+footer{text-align:center}
 </style></head><body>
 <svg class="defs" aria-hidden="true"><filter id="akw" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="18"/><feGaussianBlur stdDeviation=".6"/></filter></svg>
 <h1>Rymowisko</h1>
-<p class="sub">Piosenki dla dzieci · pierwsze trzy kolory</p>
-<button class="t" style="--k:#d62828" data-src="audio/czerwony.mp3"><h2>1. Kolor czerwony</h2><span class="st">▶ odtwórz</span></button>
-<button class="t" style="--k:#f2c200" data-src="audio/kaczka.mp3"><h2>2. Żółta kaczka</h2><span class="st">▶ odtwórz</span></button>
-<button class="t" style="--k:#f07c13" data-src="audio/pomarancz.mp3"><h2>3. Pan Pomarańcz</h2><span class="st">▶ odtwórz</span></button>
-<audio id="pl" controls preload="metadata" controlslist="nodownload" playsinline></audio>
-<footer>Słowa: Piotr Starzyński · nagrane w Sound&amp;Wave, grudzień 2026 · materiał do odsłuchu, prosimy nie rozpowszechniać</footer>
+<p class="sub">Piosenki dla dzieci</p>
+<button class="t" style="--k:#d62828" data-src="audio/czerwony.mp3"><h2>Kolor czerwony</h2><span class="hint">← kliknij, żeby odtworzyć</span></button>
+<button class="t" style="--k:#f2c200" data-src="audio/kaczka.mp3"><h2>Żółta kaczka</h2></button>
+<button class="t" style="--k:#f07c13" data-src="audio/pomarancz.mp3"><h2>Pan Pomarańcz</h2></button>
+<div class="radio" id="radio">
+  <button class="gp" id="gp" aria-label="Odtwórz"><svg viewBox="0 0 24 24"><path id="ik" d="M8 5l11 7-11 7z"/></svg></button>
+  <div class="skala"><div class="tytul" id="tyt">Wybierz piosenkę</div>
+   <div class="pas" id="pas"><div class="wsk" id="wsk"></div></div>
+   <div class="czas"><span id="cz1">0:00</span><span id="cz2">0:00</span></div></div>
+</div>
+<audio id="pl" preload="metadata" playsinline></audio>
+<footer>© Rymowisko 2026</footer>
 <script>
-// Jeden odtwarzacz dla wszystkich utworów: iOS gra kolejny utwór po zakończeniu tylko w tym samym elemencie audio.
 const pl=document.getElementById('pl'), t=[...document.querySelectorAll('.t')]; let i=-1;
-function graj(n){ if(n<0||n>=t.length) return; i=n; t.forEach((b,k)=>{b.classList.toggle('on',k===n);b.querySelector('.st').textContent=k===n?'♪ gra':'▶ odtwórz'});
-  pl.src=t[n].dataset.src; pl.load(); pl.play().catch(()=>{}); }
+const $=id=>document.getElementById(id), mm=x=>isFinite(x)?Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0'):'0:00';
+function ikona(){ $('ik').setAttribute('d', pl.paused?'M8 5l11 7-11 7z':'M7 5h4v14H7zM13 5h4v14h-4z'); t.forEach((b,k)=>b.classList.toggle('on',k===i&&!pl.paused)); }
+function graj(n){ if(n<0||n>=t.length) return; i=n; pl.src=t[n].dataset.src; pl.load(); pl.play().catch(()=>{}); $('tyt').textContent=t[n].querySelector('h2').textContent; document.getElementById('radio').style.setProperty('--k',getComputedStyle(t[n]).getPropertyValue('--k')); }
 t.forEach((b,k)=>b.addEventListener('click',()=>{ if(k===i){ pl.paused?pl.play():pl.pause(); } else graj(k); }));
+$('gp').addEventListener('click',()=>{ if(i<0) graj(0); else pl.paused?pl.play():pl.pause(); });
+$('pas').addEventListener('click',e=>{ if(!pl.duration) return; const r=e.currentTarget.getBoundingClientRect(); pl.currentTime=pl.duration*(e.clientX-r.left)/r.width; });
+pl.addEventListener('timeupdate',()=>{ $('wsk').style.left=(pl.duration?100*pl.currentTime/pl.duration:0)+'%'; $('cz1').textContent=mm(pl.currentTime); $('cz2').textContent=mm(pl.duration); });
+['play','pause'].forEach(e=>pl.addEventListener(e,ikona));
 pl.addEventListener('ended',()=>graj(i+1));
 </script>
 </body></html>
