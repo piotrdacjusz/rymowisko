@@ -91,8 +91,6 @@ body.grano:not(.czytano) .dop{opacity:1}
 .dop svg{position:absolute;left:66px;top:8px;width:34px;height:58px}
 .w.on::before{content:none}
 .tekst{position:relative}
-.kr{position:absolute;left:0;top:0;width:13px;height:13px;margin:-15px 0 0 -6px;border-radius:50%;background:var(--k);box-shadow:0 0 0 2px rgba(50,55,60,.35),0 2px 4px rgba(50,40,20,.3);opacity:0;transition:opacity .3s;pointer-events:none;z-index:2}
-.t.on .kr.ok{opacity:1}
 #dol .radio{gap:6px;padding-left:10px}
 .sk{flex:none;width:40px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center;position:relative}
 .sk svg{width:22px;height:22px;fill:#d9c7a6}
@@ -106,6 +104,10 @@ body.grano:not(.czytano) .dop{opacity:1}
 .skala{margin-left:6px}
 #dol .mann{opacity:0;transform:rotate(7deg) scale(.5);transition:opacity .25s,transform .35s cubic-bezier(.3,1.6,.5,1)}
 #dol.tasma .mann{opacity:1;transform:rotate(7deg) scale(1)}
+.w{padding-left:1.1em;text-indent:-1.1em}
+.p{display:inline-block;text-indent:0}
+.w.on{color:var(--atrament);-webkit-text-stroke:.7px var(--atrament)}
+.dr{position:absolute;float:none;margin:0;pointer-events:none;z-index:-1}
 </style></head><body>
 <svg class="defs" aria-hidden="true"><filter id="akw" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="18"/><feGaussianBlur stdDeviation=".6"/></filter></svg>
 <h1>Rymowisko</h1>
@@ -131,38 +133,40 @@ body.grano:not(.czytano) .dop{opacity:1}
 <footer>© Rymowisko 2026</footer>
 <script>
 const pl=document.getElementById('pl'), t=[...document.querySelectorAll('.t')]; let i=-1, tryb='', L={}, akt=-1, ruch=0;
-const DR={czerwony:['c1','c2','c3'],kaczka:['k1','k2','k3'],pomarancz:['p1','p2','p3']}, LEAD=0.3, $=id=>document.getElementById(id), mm=x=>isFinite(x)?Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0'):'0:00';
+function wiersz(x){ const w=x.split(' '); if(w.length<5) return '<span class="p">'+x+'</span>';
+ let best=-1,ocena=1e9; for(let q=1;q<w.length;q++){ const l=w.slice(0,q).join(' ').length, d=Math.abs(l-x.length/2)-(/[,.!?;:…-]$/.test(w[q-1])?8:0); if(d<ocena){ocena=d;best=q;} }
+ return '<span class="p">'+w.slice(0,best).join(' ')+'</span> <span class="p">'+w.slice(best).join(' ')+'</span>'; }
+const DR={czerwony:'c1 c4 c2 c5 c3 c6 c7 c8 c9'.split(' '),kaczka:'k1 k4 k2 k5 k3 k6 k7 k8 k9'.split(' '),pomarancz:'p1 p4 p2 p5 p6 p7 p3 p8 p9'.split(' ')}, LEAD=0.3, $=id=>document.getElementById(id), mm=x=>isFinite(x)?Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0'):'0:00';
 const plik=n=>t[n].dataset.a+tryb+'.mp3';
 function ikona(){ $('ik').setAttribute('d', pl.paused?'M8 5l11 7-11 7z':'M7 5h4v14H7zM13 5h4v14h-4z'); t.forEach((b,k)=>b.classList.toggle('on',k===i&&!pl.paused)); }
 function skocz(s){ if(pl.readyState>0) pl.currentTime=s; else pl.addEventListener('loadedmetadata',()=>pl.currentTime=s,{once:true}); }
-function graj(n,od){ if(n<0||n>=t.length) return; if(t.some(x=>x.classList.contains('open'))&&!t[n].classList.contains('open')){ t.forEach(x=>x.classList.remove('open')); t[n].classList.add('open'); setTimeout(()=>t[n].scrollIntoView({block:'start',behavior:'smooth'}),50); } i=n; akt=-1; pl.src=plik(n); pl.load(); if(od) skocz(od); pl.play().catch(()=>{}); $('tyt').textContent=t[n].querySelector('h2').textContent; $('radio').style.setProperty('--k',getComputedStyle(t[n]).getPropertyValue('--k')); }
+function graj(n,od){ if(n<0||n>=t.length) return; if(t.some(x=>x.classList.contains('open'))&&!t[n].classList.contains('open')){ t.forEach(x=>x.classList.remove('open')); t[n].classList.add('open'); rozsyp(t[n]); setTimeout(()=>t[n].scrollIntoView({block:'start',behavior:'smooth'}),50); } i=n; akt=-1; pl.src=plik(n); pl.load(); if(od) skocz(od); pl.play().catch(()=>{}); $('tyt').textContent=t[n].querySelector('h2').textContent; $('radio').style.setProperty('--k',getComputedStyle(t[n]).getPropertyValue('--k')); }
 t.forEach((b,k)=>{
  b.querySelector('.pl').addEventListener('click',()=>{ if(k===i){ pl.paused?pl.play():pl.pause(); } else graj(k); });
- b.querySelector('.ty').addEventListener('click',()=>{ const o=b.classList.toggle('open'); if(o) document.body.classList.add('czytano'); if(o&&(k!==i||pl.paused)) k===i?pl.play():graj(k); });
+ b.querySelector('.ty').addEventListener('click',()=>{ const o=b.classList.toggle('open'); if(o) rozsyp(b); if(o) document.body.classList.add('czytano'); if(o&&(k!==i||pl.paused)) k===i?pl.play():graj(k); });
 });
 document.querySelectorAll('.kl').forEach(k=>k.addEventListener('click',()=>{
  document.querySelectorAll('.kl').forEach(x=>x.classList.toggle('on',x===k)); $('dol').classList.toggle('tasma',k.dataset.m==='-tasma'); if(tryb===k.dataset.m) return; tryb=k.dataset.m;
  if(i<0) return; const s=pl.currentTime, gra=!pl.paused; pl.src=plik(i); pl.load(); skocz(s); if(gra) pl.play().catch(()=>{});
 }));
 fetch('dane/linie.json').then(r=>r.json()).then(d=>{ L=d; t.forEach((b,k)=>{ const z=d[b.dataset.k];
- const dr=DR[b.dataset.k], zw=[]; z.l.forEach(([s,x,ws],j)=>{ if(!j||z.br.includes(j)) zw.push([]); zw[zw.length-1].push('<div class="w" data-s="'+s+'">'+x.split(' ').map((y,q)=>'<span data-s="'+ws[q]+'">'+y+'</span>').join(' ')+'</div>'); });
- b.querySelector('.tekst').innerHTML='<i class="kr"></i>'+zw.map((w,n)=>'<div class="zw">'+(dr?'<img class="dr" src="obrazki/'+dr[n%dr.length]+'.png" alt="">':'')+w.join('')+'</div>').join('');
+ const dr=DR[b.dataset.k], zw=[]; z.l.forEach(([s,x,ws],j)=>{ if(!j||z.br.includes(j)) zw.push([]); zw[zw.length-1].push('<div class="w" data-s="'+s+'">'+wiersz(x)+'</div>'); });
+ b.querySelector('.tekst').innerHTML=zw.map(w=>'<div class="zw">'+w.join('')+'</div>').join('');
  b.querySelectorAll('.w').forEach(w=>w.addEventListener('click',()=>{ const s=Math.max(0,+w.dataset.s-1); if(k===i){ pl.currentTime=s; pl.play(); } else graj(k,s); }));
 });});
 function wers(){ if(i<0||!t[i].classList.contains('open')) return; const w=[...t[i].querySelectorAll('.w')], c=pl.currentTime+LEAD;
  let j=-1; w.forEach((e,n)=>{ if(+e.dataset.s<=c) j=n; }); if(j===akt) return; akt=j;
  w.forEach((e,n)=>e.classList.toggle('on',n===j)); if(j>=0&&Date.now()-ruch>4000) w[j].scrollIntoView({block:'center',behavior:'smooth'}); }
-// kropka skacze łukiem ze słowa na słowo; przy długiej pauzie czeka na słowie i skacze w ostatniej chwili
-function kropka(){ requestAnimationFrame(kropka); if(i<0||pl.paused||!t[i].classList.contains('open')) return;
- const tk=t[i].querySelector('.tekst'), kr=tk.querySelector('.kr'), sp=[...tk.querySelectorAll('.w span')], c=pl.currentTime+0.05;
- let n=-1; for(let q=0;q<sp.length;q++){ if(+sp[q].dataset.s<=c) n=q; else break; }
- if(n<0){ kr.classList.remove('ok'); return; } kr.classList.add('ok');
- const tb=tk.getBoundingClientRect(), poz=e=>{ const r=e.getBoundingClientRect(); return [r.left-tb.left+r.width/2, r.top-tb.top]; };
- const a=poz(sp[n]), nx=sp[n+1], s0=+sp[n].dataset.s; let x=a[0], y=a[1];
- if(nx){ const s1=+nx.dataset.s, lot=Math.min(s1-s0,0.45), p=(c-(s1-lot))/lot;
-  if(p>0){ const b=poz(nx), q=Math.min(p,1); x=a[0]+(b[0]-a[0])*q; y=a[1]+(b[1]-a[1])*q-Math.sin(Math.PI*q)*18; } }
- kr.style.transform='translate('+x+'px,'+y+'px)'; }
-requestAnimationFrame(kropka);
+// akwarelki: tam, gdzie wersy zostawiają pusto z prawej; nieregularnie, ale tak samo przy każdym otwarciu
+function rozsyp(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.querySelectorAll('.dr').forEach(e=>e.remove());
+ const dr=DR[b.dataset.k], W=tk.clientWidth, tb=tk.getBoundingClientRect(), H=tk.scrollHeight, pr=[];
+ tk.querySelectorAll('.p').forEach(s=>{ for(const r of s.getClientRects()) pr.push([r.top-tb.top,r.bottom-tb.top,r.right-tb.left]); });
+ const prawa=(y0,y1)=>pr.reduce((m,[a,c,r])=>a<y1&&c>y0?Math.max(m,r):m,0);
+ let z=b.dataset.k.length*7919, rnd=()=>((z=(z*16807)%2147483647)/2147483647), y=rnd()*30, n=0;
+ while(y<H-30){ const s=46+rnd()*42, R=prawa(y-4,y+s+4), wolne=W+14-R-s-8;
+  if(wolne>0){ const im=document.createElement('img'); im.className='dr'; im.alt=''; im.src='obrazki/'+dr[n++%dr.length]+'.png';
+   im.style.cssText='left:'+(R+8+rnd()*wolne)+'px;top:'+y+'px;width:'+s+'px;transform:rotate('+(rnd()*36-18)+'deg)'+(rnd()<.4?' scaleX(-1)':'');
+   tk.appendChild(im); y+=s*(.75+rnd()*.9); } else y+=12; } }
 ['touchmove','wheel'].forEach(e=>addEventListener(e,()=>ruch=Date.now(),{passive:true}));
 $('gp').addEventListener('click',()=>{ if(i<0) graj(0); else pl.paused?pl.play():pl.pause(); });
 $('pas').addEventListener('click',e=>{ if(!pl.duration) return; const r=e.currentTarget.getBoundingClientRect(); pl.currentTime=pl.duration*(e.clientX-r.left)/r.width; });
@@ -171,7 +175,7 @@ pl.addEventListener('timeupdate',()=>{ $('wsk').style.left=(pl.duration?100*pl.c
 pl.addEventListener('play',()=>document.body.classList.add('grano'));
 // „Rymowisko” na całą szerokość kolumny
 function napis(){ const n=document.querySelector('h1'); n.style.fontSize='100px'; n.style.display='inline-block'; const w=n.getBoundingClientRect().width; n.style.display=''; n.style.fontSize=(100*n.parentElement.clientWidth/w*0.9)+'px'; }
-document.fonts.ready.then(napis); addEventListener('load',napis); setTimeout(napis,800); addEventListener('resize',napis);
+document.fonts.ready.then(napis); addEventListener('load',napis); setTimeout(napis,800); addEventListener('resize',()=>{ napis(); t.forEach(x=>x.classList.contains('open')&&rozsyp(x)); });
 new ResizeObserver(()=>{ const x=$('dol').offsetHeight+24+'px'; document.body.style.paddingBottom=x; document.documentElement.style.scrollPaddingBottom=x; }).observe($('dol'));
 let rep=0; // 0 bez powtarzania · 1 cała lista w kółko · 2 jeden utwór w kółko
 const dalej=k=>k<t.length?k:(rep===1?0:-1), wstecz=k=>k>=0?k:(rep===1?t.length-1:0);
