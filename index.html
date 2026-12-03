@@ -57,23 +57,38 @@ footer{text-align:center}
 .kl.on{transform:translateY(6px);box-shadow:0 1px 0 #b49a6c,0 3px 0 #1c150f;background:linear-gradient(#e7d3a6,#dcc392)}
 .kl.on::before{background:var(--bursztyn);box-shadow:0 0 8px 2px rgba(232,163,61,.8)}
 .mann{position:absolute;right:-10px;bottom:-6px;width:112px;transform:rotate(7deg);pointer-events:none}
+#dol{--k:var(--bursztyn);position:fixed;left:0;right:0;bottom:0;z-index:5;max-width:560px;margin:0 auto;padding:0 10px max(10px,env(safe-area-inset-bottom))}
+#dol .radio{position:static;margin:0;border-radius:18px 18px 0 0;border-bottom:0;box-shadow:none}
+#dol .karaoke{margin:0;padding:4px 16px 16px;border-top:2px dashed #5a4636;border-radius:0 0 18px 18px;box-shadow:0 10px 22px rgba(60,40,20,.35)}
+#dol .kt{font-size:22px;margin:0 0 6px 2px;color:#d9c7a6}
+#dol .klaw{gap:8px;width:calc(100% - 84px)}
+#dol .kl{height:38px;font-size:22px;box-shadow:0 5px 0 #b49a6c,0 7px 0 #1c150f}
+#dol .kl.on{transform:translateY(4px);box-shadow:0 1px 0 #b49a6c,0 3px 0 #1c150f}
+#dol .mann{width:88px;right:-6px;bottom:4px}
+.t .ty{padding-right:92px}
+.t h2{line-height:1;min-height:52px;display:flex;align-items:center}
+.ob{position:absolute;right:0;top:-6px;width:108px;pointer-events:none}
+@keyframes puls{0%,100%{transform:scale(1)}50%{transform:scale(1.16)}}
+body:not(.grano) .t[data-k=czerwony] .pl{animation:puls 1.2s ease-in-out infinite}
+h1{display:block;white-space:nowrap;margin:0}
 </style></head><body>
 <svg class="defs" aria-hidden="true"><filter id="akw" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="18"/><feGaussianBlur stdDeviation=".6"/></filter></svg>
 <h1>Rymowisko</h1>
 <p class="sub">Piosenki dla dzieci</p>
-<div class="karaoke"><div class="kt">karaoke</div>
- <div class="klaw"><button class="kl on" data-m="">wył.</button><button class="kl" data-m="-linia">linia wokalu</button><button class="kl" data-m="-tasma">taśma profesjonalna</button></div>
- <img class="mann" src="mann.png" alt="">
-</div>
-<div class="podp"><span class="hint">odtwórz ↓</span><span class="hint">kliknij i śpiewaj ↓</span></div>
-<div class="t" style="--k:#d62828" data-a="audio/czerwony" data-k="czerwony"><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Kolor czerwony</h2></button><div class="tekst"></div></div>
-<div class="t" style="--k:#f2c200" data-a="audio/kaczka" data-k="kaczka"><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Żółta kaczka</h2></button><div class="tekst"></div></div>
-<div class="t" style="--k:#f07c13" data-a="audio/pomarancz" data-k="pomarancz"><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Pan Pomarańcz</h2></button><div class="tekst"></div></div>
+<div class="t" style="--k:#d62828" data-a="audio/czerwony" data-k="czerwony"><img class="ob" src="obrazki/czerwony.png" alt=""><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Kolor czerwony</h2></button><div class="tekst"></div></div>
+<div class="t" style="--k:#f2c200" data-a="audio/kaczka" data-k="kaczka"><img class="ob" src="obrazki/kaczka.png" alt=""><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Żółta kaczka</h2></button><div class="tekst"></div></div>
+<div class="t" style="--k:#f07c13" data-a="audio/pomarancz" data-k="pomarancz"><img class="ob" src="obrazki/pomarancz.png" alt=""><button class="pl" aria-label="Odtwórz"></button><button class="ty"><h2>Pan Pomarańcz</h2></button><div class="tekst"></div></div>
+<div id="dol">
 <div class="radio" id="radio">
   <button class="gp" id="gp" aria-label="Odtwórz"><svg viewBox="0 0 24 24"><path id="ik" d="M8 5l11 7-11 7z"/></svg></button>
   <div class="skala"><div class="tytul" id="tyt">Wybierz piosenkę</div>
    <div class="pas" id="pas"><div class="wsk" id="wsk"></div></div>
    <div class="czas"><span id="cz1">0:00</span><span id="cz2">0:00</span></div></div>
+</div>
+<div class="karaoke"><div class="kt">karaoke</div>
+ <div class="klaw"><button class="kl on" data-m="">wył.</button><button class="kl" data-m="-linia">linia wokalu</button><button class="kl" data-m="-tasma">taśma profesjonalna</button></div>
+ <img class="mann" src="mann.png" alt="">
+</div>
 </div>
 <audio id="pl" preload="metadata" playsinline></audio>
 <footer>© Rymowisko 2026</footer>
@@ -104,6 +119,11 @@ $('gp').addEventListener('click',()=>{ if(i<0) graj(0); else pl.paused?pl.play()
 $('pas').addEventListener('click',e=>{ if(!pl.duration) return; const r=e.currentTarget.getBoundingClientRect(); pl.currentTime=pl.duration*(e.clientX-r.left)/r.width; });
 pl.addEventListener('timeupdate',()=>{ $('wsk').style.left=(pl.duration?100*pl.currentTime/pl.duration:0)+'%'; $('cz1').textContent=mm(pl.currentTime); $('cz2').textContent=mm(pl.duration); wers(); });
 ['play','pause'].forEach(e=>pl.addEventListener(e,ikona));
+pl.addEventListener('play',()=>document.body.classList.add('grano'));
+// „Rymowisko” na całą szerokość kolumny
+function napis(){ const n=document.querySelector('h1'); n.style.fontSize='100px'; n.style.display='inline-block'; const w=n.getBoundingClientRect().width; n.style.display=''; n.style.fontSize=(100*n.parentElement.clientWidth/w*0.9)+'px'; }
+document.fonts.ready.then(napis); addEventListener('resize',napis);
+new ResizeObserver(()=>{ const x=$('dol').offsetHeight+24+'px'; document.body.style.paddingBottom=x; document.documentElement.style.scrollPaddingBottom=x; }).observe($('dol'));
 pl.addEventListener('ended',()=>graj(i+1));
 </script>
 </body></html>
