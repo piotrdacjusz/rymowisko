@@ -194,31 +194,25 @@ function wers(){ if(i<0||!t[i].classList.contains('open')) return; const w=[...t
  let j=-1; w.forEach((e,n)=>{ if(+e.dataset.s<=c) j=n; }); if(j===akt) return; akt=j;
  w.forEach((e,n)=>e.classList.toggle('on',n===j)); if(j>=0&&Date.now()-ruch>4000) w[j].scrollIntoView({block:'center',behavior:'smooth'}); }
 // scenki: każda przypięta do swojego wersu; staje z prawej, a jak nie ma miejsca — w przerwie za zwrotką. Tekst się nie rusza.
-const SCENY={czerwony:[[/domku/,'cz01'],[/malinami/,'cz02'],[/strażack/,'cz03'],[/barszcz/,'cz04'],[/Róż czerwonych/,'cz05'],[/Śni mu/,'cz06'],[/Truskawka, Arbuz/,'cz07'],[/Pomidor, biedronka/,'cz08'],[/Kapturek/,'cz09'],[/koszyku/,'cz10'],[/śmieje/,'cz11'],[/mróz/,'cz12'],[/wstydzę/,'cz13'],[/Spalam raka/,'cz14']],
- kaczka:[[/Kukurydzę/,'ka01'],[/Ananasa/,'ka02'],[/jagieł/,'ka03'],[/Mirabelka/,'ka04'],[/jabłka/,'ka05'],[/miodu/,'ka06'],[/Naleśniki/,'ka07'],[/Popcorn/,'ka08'],[/biszkopty/,'ka09'],[/nic już nie zostało/,'ka10'],[/prosi chleb/,'ka11'],[/przeczytała/,'ka12']],
- pomarancz:[[/wiewiórka/,'po01'],[/bursztynową czapkę/,'po02'],[/Tygrys/,'po03'],[/Lis pod łapę/,'po04'],[/Orangutan/,'po05'],[/Kogutowi/,'po06'],[/beza/,'po07'],[/Kto prowadzi/,'po08'],[/zmęczą się/,'po09'],[/za górą się chowa/,'po10'],[/sowa/,'po11'],[/dobre sny/,'po12']]};
+// obrazki przy wersach (07.12): tylko te, które przeszły narzedzia/weryfikator.py; każdy w linii swojego wersu, tuż za jego końcem,
+// wysokość ~1,4 wiersza; nie ma miejsca na tym ekranie → obrazek nie pojawia się wcale (nie wędruje gdzie indziej). Tekst się nie rusza.
+const SCENY={czerwony:[[/Róż czerwonych/,'c5'],[/Truskawka, Arbuz/,'c6'],[/Pomidor, biedronka/,'c8'],[/Pomidor, biedronka/,'c1'],[/wiśnie/,'c2'],[/koszyku/,'sceny/cz10'],[/jarzębin/,'c7'],[/śmieje/,'sceny/cz11']],
+ kaczka:[[/Kukurydzę/,'k1'],[/gruszka/,'k3'],[/przeczytała/,'sceny/ka12']],
+ pomarancz:[[/Lis pod łapę/,'sceny/po04'],[/Orangutan/,'sceny/po05'],[/Kogutowi/,'sceny/po06'],[/za górą się chowa/,'sceny/po10'],[/sowa/,'sceny/po11'],[/dobre sny/,'sceny/po12']]};
 function dopasuj(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.style.fontSize='23px';
  const ws=[...tk.querySelectorAll('.w')]; ws.forEach(w=>w.style.fontSize='');
  const W=tk.clientWidth-4, naj=Math.max(...ws.map(w=>w.scrollWidth)); const f=Math.max(18,Math.min(23,23*W/naj));
  tk.style.fontSize=f+'px'; ws.forEach(w=>{ const s=w.scrollWidth; if(s>W) w.style.fontSize=Math.max(14,f*W/s)+'px'; }); }
 function rozsyp(b){ const tk=b.querySelector('.tekst'); if(!tk.offsetWidth) return; tk.querySelectorAll('.dr,.rz').forEach(e=>e.remove());
- const W=tk.clientWidth, ws=[...tk.querySelectorAll('.w')], uzyte={}, zl=[];
- const obraz=(f,s)=>{ const im=document.createElement('img'); im.className='dr'; im.alt=''; im.src='obrazki/sceny/'+f+'.png'; im.onerror=()=>im.remove(); im.style.cssText='width:'+s+'px;height:'+s+'px;object-fit:contain'; return im; };
- ws.forEach((w,n)=>{ const tr=(SCENY[b.dataset.k]||[]).find(([re,f])=>re.test(w.textContent)&&!uzyte[f]); if(tr){ uzyte[tr[1]]=1; zl.push([n,tr[1]]); } });
- // rzędy między zwrotkami przesuwają wersy, więc układam do skutku: najpierw rzędy, potem obrazki z prawej na nowych pozycjach
- const wRzedzie=new Set();
- for(let runda=0;runda<5;runda++){
-  tk.querySelectorAll('.dr,.rz').forEach(e=>e.remove());
-  const doRzedu=new Map(); zl.forEach(([n,f])=>{ if(!wRzedzie.has(f)) return; const zw=ws[n].closest('.zw'); if(!doRzedu.has(zw)) doRzedu.set(zw,[]); doRzedu.get(zw).push(f); });
-  doRzedu.forEach((fs,zw)=>{ const rz=document.createElement('div'); rz.className='rz'; fs.forEach(f=>rz.appendChild(obraz(f,112))); zw.after(rz); });
-  const tb=tk.getBoundingClientRect(), lin=ws.map(w=>{ const g=document.createRange(); g.selectNodeContents(w); const r=g.getBoundingClientRect(); return [r.top-tb.top,r.bottom-tb.top,r.right-tb.left]; });
-  const prawa=(y0,y1)=>lin.reduce((m,[a,c,r])=>a<y1&&c>y0?Math.max(m,r):m,0);
-  let dol=-1e9, nowe=false;
-  zl.forEach(([n,f])=>{ if(wRzedzie.has(f)) return; const s=104; let ok=false;
-   for(const c of [n,n+1,n-1,n+2]){ if(c<0||c>=lin.length) continue; const y=lin[c][0]-6; if(y<dol+4) continue; const R=prawa(y,y+s), wolne=W+12-R-s;
-    if(wolne>=0){ const im=obraz(f,s); im.style.position='absolute'; im.style.left=(R+Math.min(wolne,14))+'px'; im.style.top=y+'px'; tk.appendChild(im); dol=y+s; ok=true; break; } }
-   if(!ok){ wRzedzie.add(f); nowe=true; } });
-  if(!nowe) break; } }
+ const W=tk.clientWidth, tb=tk.getBoundingClientRect(), ws=[...tk.querySelectorAll('.w')], uzyte=new Set();
+ const lin=ws.map(w=>{ const g=document.createRange(); g.selectNodeContents(w); const r=g.getBoundingClientRect(), q=w.getBoundingClientRect(); return {top:q.top-tb.top,bot:q.bottom-tb.top,right:r.right-tb.left}; });
+ const prawa=(y0,y1)=>lin.reduce((m,l)=>l.top<y1&&l.bot>y0?Math.max(m,l.right):m,0);
+ ws.forEach((w,n)=>{ const tr=(SCENY[b.dataset.k]||[]).find(([re,f])=>!uzyte.has(f)&&re.test(w.textContent)); if(!tr) return;
+  const lh=lin[n].bot-lin[n].top, s=Math.round(lh*1.4), top=lin[n].top+(lh-s)/2, R=prawa(top,top+s);
+  if(W+10-R-10-s<0) return;
+  const im=document.createElement('img'); im.className='dr'; im.alt=''; im.src='obrazki/'+tr[1]+'.png'; im.dataset.n=n;
+  im.style.cssText='position:absolute;left:'+(R+10)+'px;top:'+top+'px;width:'+s+'px;height:'+s+'px;object-fit:contain';
+  tk.appendChild(im); uzyte.add(tr[1]); }); }
 ['touchmove','wheel'].forEach(e=>addEventListener(e,()=>ruch=Date.now(),{passive:true}));
 $('gp').addEventListener('click',()=>{ if(i<0) graj(0); else pl.paused?pl.play():pl.pause(); });
 $('pas').addEventListener('click',e=>{ if(!pl.duration) return; const r=e.currentTarget.getBoundingClientRect(); pl.currentTime=pl.duration*(e.clientX-r.left)/r.width; });
