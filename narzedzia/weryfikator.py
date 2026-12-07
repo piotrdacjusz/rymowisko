@@ -6,6 +6,7 @@ pary.json = [["obrazki/sceny/cz07.png", "wers"], ...]"""
 import json, sys, subprocess, pathlib, textwrap
 from PIL import Image, ImageDraw
 pary = json.loads(pathlib.Path(sys.argv[1]).read_text()); wyj = sys.argv[2]
+WINIETA = len(sys.argv) > 3 and sys.argv[3] == "winieta"  # winieta = ilustracja ok. 140 px pod całą zwrotką, wers = cała zwrotka
 R = pathlib.Path(__file__).resolve().parent.parent
 K = 300; kol = 4; wier = (len(pary) + kol - 1) // kol
 arkusz = Image.new("RGB", (kol * K, wier * K), "white"); d = ImageDraw.Draw(arkusz)
@@ -14,13 +15,15 @@ for n, (plik, _) in enumerate(pary):
     tlo = Image.new("RGB", im.size, (250, 250, 225)); tlo.paste(im, mask=im.split()[3])
     x, y = (n % kol) * K, (n // kol) * K; arkusz.paste(tlo, (x + 15, y + 25)); d.text((x + 6, y + 4), str(n + 1), fill="black")
 arkusz.save("/tmp/weryfikator-arkusz.png")
-lista = "\n".join(f"{n+1}. wers: „{w}”" for n, (_, w) in enumerate(pary))
+GDZIE = ("Każdy będzie winietą (ok. 140 px wysokości, wyśrodkowaną) w przerwie POD zwrotką podaną niżej, jak w starej książeczce; ma pokazywać postacie albo rzeczy z tej zwrotki." if WINIETA else "Każdy będzie stał na stronie jako MAŁA ikonka (wysokość ok. 1–1,5 linii tekstu, ok. 40 px) tuż za końcem swojego wersu piosenki.")
+CO = "zwrotka" if WINIETA else "wers"
+lista = "\n".join(f"{n+1}. {CO}: „{w}”" for n, (_, w) in enumerate(pary))
 prompt = textwrap.dedent(f"""\
  Jesteś bezlitosnym redaktorem ilustracji do książeczek dla dzieci 4–6 lat. Na arkuszu są ponumerowane obrazki (akwarela).
- Każdy będzie stał na stronie jako MAŁA ikonka (wysokość ok. 1–1,5 linii tekstu, ok. 40 px) tuż za końcem swojego wersu piosenki.
+ {GDZIE}
  Oceń każdy obrazek osobno. ODRZUĆ, jeśli: wygląda jak typowy AI slop (dziwna anatomia, za dużo kończyn/pyszczków, postać wychodząca
  z każdego otworu, nienaturalne zlanie obiektów), jest creepy lub niepokojący dla dziecka, nie przedstawia wyraźnie tego, o czym jest wers,
- albo w rozmiarze 40 px będzie nieczytelną plamą. OK tylko, gdy jest czytelny, śmieszny lub uroczy i pasuje do wersu.
+ albo w docelowym rozmiarze będzie nieczytelny. OK tylko, gdy jest czytelny, śmieszny lub uroczy i pasuje do wersu.
  Wersy:
  {lista}
  Odpowiedz WYŁĄCZNIE tablicą JSON: [{{"nr":1,"werdykt":"OK"|"ODRZUĆ","powod":"krótko po polsku"}}, ...] dla wszystkich {len(pary)} obrazków.""")
