@@ -1,0 +1,1699 @@
+{
+ "utwor": "kaczka",
+ "przesuniecie_stemow_s": -0.93,
+ "tonacja": "C",
+ "rejony": [
+  {
+   "od_wersu": "Żółta kaczko, co tam jesz?",
+   "tonacja": "C",
+   "kapo": 5
+  },
+  {
+   "od_wersu": "No bo przeczytała gdzieś",
+   "tonacja": "C#",
+   "kapo": 6
+  }
+ ],
+ "wstep": [
+  "G",
+  "D",
+  "G"
+ ],
+ "strofy": [
+  {
+   "etykieta": "Refren",
+   "kapo": 5,
+   "wersy": [
+    {
+     "tekst": "Żółta kaczko, co tam jesz?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Pewnie jakąś żółtą rzecz!",
+     "akordy": [
+      "G",
+      "Am",
+      "D"
+     ]
+    },
+    {
+     "tekst": "Żółta kaczko, zjadasz co?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Wszystko, co jest na żół-to!",
+     "akordy": [
+      "C",
+      "G"
+     ]
+    }
+   ]
+  },
+  {
+   "etykieta": "Zwrotka 1",
+   "kapo": 5,
+   "wersy": [
+    {
+     "tekst": "Kukurydzę! Się nie wstydzę. Wcina",
+     "akordy": [
+      "G"
+     ]
+    },
+    {
+     "tekst": "żółte ziarna szybko, prosto z pola naprzeciwko.",
+     "akordy": [
+      "G",
+      "C"
+     ]
+    },
+    {
+     "tekst": "Ananasa! Pełna klasa. Złote plastry",
+     "akordy": [
+      "C"
+     ]
+    },
+    {
+     "tekst": "prosto z puszki zapełniają kacze brzuszki.",
+     "akordy": [
+      "D"
+     ]
+    },
+    {
+     "tekst": "Z jagieł kasza! Dobra nasza. W brzuchu",
+     "akordy": [
+      "G"
+     ]
+    },
+    {
+     "tekst": "szybko napęcznieje. Kaczkę syci i ogrzeje.",
+     "akordy": [
+      "G",
+      "C"
+     ]
+    },
+    {
+     "tekst": "Mirabelka! Radość wielka. Kiedy robi",
+     "akordy": [
+      "C"
+     ]
+    },
+    {
+     "tekst": "się dojrzała spada z drzewa pyszna cała.",
+     "akordy": [
+      "G"
+     ]
+    },
+    {
+     "tekst": "Żółte jabłka, żółtka jajka, żółta gruszka",
+     "akordy": [
+      "C",
+      "G",
+      "A?"
+     ]
+    },
+    {
+     "tekst": "Wszystko leci wprost do brzuszka",
+     "akordy": [
+      "D?",
+      "G"
+     ]
+    }
+   ]
+  },
+  {
+   "etykieta": "Refren",
+   "kapo": 5,
+   "wersy": [
+    {
+     "tekst": "Żółta kaczko, co tam jesz?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Pewnie jakąś żółtą rzecz!",
+     "akordy": [
+      "G",
+      "Am",
+      "D"
+     ]
+    },
+    {
+     "tekst": "Żółta kaczko, zjadasz co?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Wszystko, co jest na żół-to!",
+     "akordy": [
+      "C",
+      "G"
+     ]
+    }
+   ]
+  },
+  {
+   "etykieta": "Zwrotka 2",
+   "kapo": 5,
+   "wersy": [
+    {
+     "tekst": "Kaczka zjadła drugie danie i kolację i śniadanie",
+     "akordy": [
+      "G"
+     ]
+    },
+    {
+     "tekst": "Czas na deser, zje go mało, żeby w brzuchu nie bolało",
+     "akordy": [
+      "C",
+      "D"
+     ]
+    },
+    {
+     "tekst": "Może miodu? Zje go z głodu. Hyc łyżeczka do dziubeczka.",
+     "akordy": [
+      "G"
+     ]
+    },
+    {
+     "tekst": "Naleśniki z dobrym dżemem. Później rurka z żółtym kremem.",
+     "akordy": [
+      "C",
+      "D?"
+     ]
+    },
+    {
+     "tekst": "Popcorn, chałwa, miękkie masło, frytki, lody - słodkie ciasto.",
+     "akordy": [
+      "C",
+      "G",
+      "D?"
+     ]
+    },
+    {
+     "tekst": "Trzy biszkopty, pączek z lukrem, budyń, z kukurydzy chrupki",
+     "akordy": [
+      "D?",
+      "G",
+      "C"
+     ]
+    },
+    {
+     "tekst": "Rety, nic już nie zostało…",
+     "akordy": [
+      "C",
+      "G?"
+     ]
+    },
+    {
+     "tekst": "Kaczko, miałaś ich zjeść mało...",
+     "akordy": [
+      "G?"
+     ]
+    }
+   ]
+  },
+  {
+   "etykieta": "Refren",
+   "kapo": 5,
+   "wersy": [
+    {
+     "tekst": "Żółta kaczko, co tam jesz?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Pewnie jakąś żółtą rzecz!",
+     "akordy": [
+      "G",
+      "Am",
+      "D"
+     ]
+    },
+    {
+     "tekst": "Żółta kaczko, zjadasz co?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Wszystko, co jest na żół-to!",
+     "akordy": [
+      "C",
+      "G"
+     ]
+    }
+   ]
+  },
+  {
+   "etykieta": "Zwrotka 3",
+   "kapo": 5,
+   "wersy": [
+    {
+     "tekst": "Dziób szeroko jest otwarty, bo głód kaczki to nie żarty",
+     "akordy": [
+      "C?",
+      "G",
+      "D?",
+      "G?",
+      "Em?",
+      "C?"
+     ]
+    },
+    {
+     "tekst": "Zjadła wszystkie swe desery, teraz chodzi na spacery",
+     "akordy": [
+      "C?",
+      "G",
+      "Am",
+      "D?"
+     ]
+    },
+    {
+     "tekst": "I o żółty prosi chleb... Żółty chleb?",
+     "akordy": [
+      "D?",
+      "C",
+      "G",
+      "D"
+     ]
+    },
+    {
+     "tekst": "Na pewno nie",
+     "akordy": [
+      "D"
+     ]
+    },
+    {
+     "tekst": "Kaczka chleba jeść nie może, choćby w żółtym był kolorze",
+     "akordy": [
+      "C",
+      "G",
+      "D",
+      "G"
+     ]
+    }
+   ]
+  },
+  {
+   "etykieta": "Zwrotka 4",
+   "kapo": 5,
+   "wersy": [
+    {
+     "tekst": "A czy wiecie, czemu kaczka zjada tylko żółte rzeczy?",
+     "akordy": [
+      "G",
+      "C",
+      "G?",
+      "F#m?",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Czemu tylko kolor słońca i cebuli głód jej leczy?",
+     "akordy": [
+      "G",
+      "A",
+      "D"
+     ]
+    },
+    {
+     "tekst": "No bo przeczytała gdzieś",
+     "akordy": [
+      "C#",
+      "D",
+      "G"
+     ]
+    },
+    {
+     "tekst": "że się stajesz tym, co jesz",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Więc by mogła żółtą być",
+     "akordy": [
+      "Em",
+      "D",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Je na żółto - więcej nic!",
+     "akordy": [
+      "G",
+      "C"
+     ]
+    }
+   ]
+  },
+  {
+   "etykieta": "Refren",
+   "kapo": 6,
+   "wersy": [
+    {
+     "tekst": "Żółta kaczko, co tam jesz?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Pewnie jakąś żółtą rzecz!",
+     "akordy": [
+      "G",
+      "Am",
+      "D"
+     ]
+    },
+    {
+     "tekst": "Żółta kaczko, zjadasz co?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Wszystko, co jest na żół-to!",
+     "akordy": [
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Żółta kaczko, co tam jesz?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Pewnie jakąś żółtą rzecz!",
+     "akordy": [
+      "G",
+      "Am",
+      "D"
+     ]
+    },
+    {
+     "tekst": "Żółta kaczko, zjadasz co?",
+     "akordy": [
+      "G",
+      "C",
+      "G"
+     ]
+    },
+    {
+     "tekst": "Wszystko, co jest na żół-to!",
+     "akordy": [
+      "C",
+      "G"
+     ]
+    }
+   ]
+  }
+ ],
+ "segmenty": [
+  {
+   "akord": "C",
+   "od": 0.0,
+   "do": 5.38702947845805,
+   "tonacja": "C",
+   "zgodnosc": 0.75,
+   "pewny": false
+  },
+  {
+   "akord": "G",
+   "od": 5.38702947845805,
+   "do": 7.058866213151927,
+   "tonacja": "C",
+   "zgodnosc": 0.9,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 7.058866213151927,
+   "do": 11.23845804988662,
+   "tonacja": "C",
+   "zgodnosc": 0.87,
+   "pewny": true
+  },
+  {
+   "akord": "Am",
+   "od": 11.23845804988662,
+   "do": 12.07437641723356,
+   "tonacja": "C",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 12.07437641723356,
+   "do": 13.839092970521541,
+   "tonacja": "C",
+   "zgodnosc": 0.8,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 13.839092970521541,
+   "do": 17.182766439909297,
+   "tonacja": "C",
+   "zgodnosc": 0.83,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 17.182766439909297,
+   "do": 18.11156462585034,
+   "tonacja": "C",
+   "zgodnosc": 0.96,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 18.11156462585034,
+   "do": 27.30666666666667,
+   "tonacja": "C",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 27.30666666666667,
+   "do": 30.743219954648527,
+   "tonacja": "C",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 30.743219954648527,
+   "do": 34.08689342403628,
+   "tonacja": "C",
+   "zgodnosc": 0.83,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 34.08689342403628,
+   "do": 41.703038548752836,
+   "tonacja": "C",
+   "zgodnosc": 0.89,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 41.703038548752836,
+   "do": 45.04671201814059,
+   "tonacja": "C",
+   "zgodnosc": 0.84,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 45.04671201814059,
+   "do": 48.48326530612245,
+   "tonacja": "C",
+   "zgodnosc": 0.9,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 48.48326530612245,
+   "do": 50.340861678004536,
+   "tonacja": "C",
+   "zgodnosc": 0.83,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 50.340861678004536,
+   "do": 52.10557823129252,
+   "tonacja": "C",
+   "zgodnosc": 0.91,
+   "pewny": true
+  },
+  {
+   "akord": "D",
+   "od": 52.10557823129252,
+   "do": 53.777414965986395,
+   "tonacja": "C",
+   "zgodnosc": 0.77,
+   "pewny": false
+  },
+  {
+   "akord": "G",
+   "od": 53.777414965986395,
+   "do": 57.12108843537415,
+   "tonacja": "C",
+   "zgodnosc": 0.77,
+   "pewny": false
+  },
+  {
+   "akord": "C",
+   "od": 57.12108843537415,
+   "do": 58.60716553287982,
+   "tonacja": "C",
+   "zgodnosc": 0.93,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 58.60716553287982,
+   "do": 59.44308390022676,
+   "tonacja": "C",
+   "zgodnosc": 0.92,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 59.44308390022676,
+   "do": 61.95083900226757,
+   "tonacja": "C",
+   "zgodnosc": 0.88,
+   "pewny": true
+  },
+  {
+   "akord": "Dm",
+   "od": 61.95083900226757,
+   "do": 62.78675736961451,
+   "tonacja": "C",
+   "zgodnosc": 0.85,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 62.78675736961451,
+   "do": 63.715555555555554,
+   "tonacja": "C",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 63.715555555555554,
+   "do": 65.38739229024944,
+   "tonacja": "C",
+   "zgodnosc": 0.91,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 65.38739229024944,
+   "do": 66.22331065759637,
+   "tonacja": "C",
+   "zgodnosc": 0.87,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 66.22331065759637,
+   "do": 67.0592290249433,
+   "tonacja": "C",
+   "zgodnosc": 0.9,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 67.0592290249433,
+   "do": 68.73106575963719,
+   "tonacja": "C",
+   "zgodnosc": 0.79,
+   "pewny": false
+  },
+  {
+   "akord": "G",
+   "od": 68.73106575963719,
+   "do": 69.56698412698412,
+   "tonacja": "C",
+   "zgodnosc": 0.88,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 69.56698412698412,
+   "do": 73.83945578231292,
+   "tonacja": "C",
+   "zgodnosc": 0.87,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 73.83945578231292,
+   "do": 75.51129251700681,
+   "tonacja": "C",
+   "zgodnosc": 0.87,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 75.51129251700681,
+   "do": 77.18312925170068,
+   "tonacja": "C",
+   "zgodnosc": 0.81,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 77.18312925170068,
+   "do": 80.61968253968254,
+   "tonacja": "C",
+   "zgodnosc": 0.87,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 80.61968253968254,
+   "do": 82.29151927437641,
+   "tonacja": "C",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 82.29151927437641,
+   "do": 83.9633560090703,
+   "tonacja": "C",
+   "zgodnosc": 0.75,
+   "pewny": false
+  },
+  {
+   "akord": "F",
+   "od": 83.9633560090703,
+   "do": 85.63519274376418,
+   "tonacja": "C",
+   "zgodnosc": 0.85,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 85.63519274376418,
+   "do": 87.30702947845805,
+   "tonacja": "C",
+   "zgodnosc": 0.9,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 87.30702947845805,
+   "do": 89.07174603174603,
+   "tonacja": "C",
+   "zgodnosc": 0.76,
+   "pewny": false
+  },
+  {
+   "akord": "C",
+   "od": 89.07174603174603,
+   "do": 90.74358276643991,
+   "tonacja": "C",
+   "zgodnosc": 0.89,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 90.74358276643991,
+   "do": 93.25133786848073,
+   "tonacja": "C",
+   "zgodnosc": 0.82,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 93.25133786848073,
+   "do": 98.35972789115647,
+   "tonacja": "C",
+   "zgodnosc": 0.74,
+   "pewny": false
+  },
+  {
+   "akord": "G",
+   "od": 98.35972789115647,
+   "do": 99.1956462585034,
+   "tonacja": "C",
+   "zgodnosc": 0.89,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 99.1956462585034,
+   "do": 103.37523809523809,
+   "tonacja": "C",
+   "zgodnosc": 0.9,
+   "pewny": true
+  },
+  {
+   "akord": "Am",
+   "od": 103.37523809523809,
+   "do": 105.04707482993197,
+   "tonacja": "C",
+   "zgodnosc": 0.71,
+   "pewny": false
+  },
+  {
+   "akord": "G",
+   "od": 105.04707482993197,
+   "do": 105.97587301587302,
+   "tonacja": "C",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 105.97587301587302,
+   "do": 112.66321995464853,
+   "tonacja": "C",
+   "zgodnosc": 0.79,
+   "pewny": false
+  },
+  {
+   "akord": "F",
+   "od": 112.66321995464853,
+   "do": 114.33505668934241,
+   "tonacja": "C",
+   "zgodnosc": 0.67,
+   "pewny": false
+  },
+  {
+   "akord": "C",
+   "od": 114.33505668934241,
+   "do": 116.09977324263039,
+   "tonacja": "C",
+   "zgodnosc": 0.88,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 116.09977324263039,
+   "do": 116.93569160997733,
+   "tonacja": "C",
+   "zgodnosc": 0.73,
+   "pewny": false
+  },
+  {
+   "akord": "C",
+   "od": 116.93569160997733,
+   "do": 117.77160997732426,
+   "tonacja": "C",
+   "zgodnosc": 0.75,
+   "pewny": false
+  },
+  {
+   "akord": "Am",
+   "od": 117.77160997732426,
+   "do": 119.44344671201814,
+   "tonacja": "C",
+   "zgodnosc": 0.7,
+   "pewny": false
+  },
+  {
+   "akord": "F",
+   "od": 119.44344671201814,
+   "do": 121.95120181405896,
+   "tonacja": "C",
+   "zgodnosc": 0.78,
+   "pewny": false
+  },
+  {
+   "akord": "C",
+   "od": 121.95120181405896,
+   "do": 123.62303854875283,
+   "tonacja": "C",
+   "zgodnosc": 0.85,
+   "pewny": true
+  },
+  {
+   "akord": "Dm",
+   "od": 123.62303854875283,
+   "do": 124.55183673469388,
+   "tonacja": "C",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 124.55183673469388,
+   "do": 126.87383219954648,
+   "tonacja": "C",
+   "zgodnosc": 0.75,
+   "pewny": false
+  },
+  {
+   "akord": "F",
+   "od": 126.87383219954648,
+   "do": 128.35990929705216,
+   "tonacja": "C",
+   "zgodnosc": 0.99,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 128.35990929705216,
+   "do": 130.03174603174602,
+   "tonacja": "C",
+   "zgodnosc": 0.98,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 130.03174603174602,
+   "do": 133.3754195011338,
+   "tonacja": "C",
+   "zgodnosc": 0.92,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 133.3754195011338,
+   "do": 135.51165532879818,
+   "tonacja": "C",
+   "zgodnosc": 0.88,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 135.51165532879818,
+   "do": 137.18349206349205,
+   "tonacja": "C",
+   "zgodnosc": 0.92,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 137.18349206349205,
+   "do": 138.85532879818595,
+   "tonacja": "C",
+   "zgodnosc": 0.84,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 138.85532879818595,
+   "do": 142.2918820861678,
+   "tonacja": "C",
+   "zgodnosc": 0.98,
+   "pewny": true
+  },
+  {
+   "akord": "F",
+   "od": 142.2918820861678,
+   "do": 143.9637188208617,
+   "tonacja": "C",
+   "zgodnosc": 0.83,
+   "pewny": true
+  },
+  {
+   "akord": "C",
+   "od": 143.9637188208617,
+   "do": 146.4714739229025,
+   "tonacja": "C",
+   "zgodnosc": 0.78,
+   "pewny": false
+  },
+  {
+   "akord": "Bm",
+   "od": 146.4714739229025,
+   "do": 147.30739229024942,
+   "tonacja": "G",
+   "zgodnosc": 0.78,
+   "pewny": false
+  },
+  {
+   "akord": "C",
+   "od": 147.30739229024942,
+   "do": 148.97922902494332,
+   "tonacja": "G",
+   "zgodnosc": 0.88,
+   "pewny": true
+  },
+  {
+   "akord": "D",
+   "od": 148.97922902494332,
+   "do": 152.41578231292516,
+   "tonacja": "C",
+   "zgodnosc": 0.87,
+   "pewny": true
+  },
+  {
+   "akord": "G",
+   "od": 152.41578231292516,
+   "do": 155.57369614512473,
+   "tonacja": "C#",
+   "zgodnosc": 0.8,
+   "pewny": true
+  },
+  {
+   "akord": "Ab",
+   "od": 155.57369614512473,
+   "do": 157.2455328798186,
+   "tonacja": "C#",
+   "zgodnosc": 0.92,
+   "pewny": true
+  },
+  {
+   "akord": "C#",
+   "od": 157.2455328798186,
+   "do": 158.91736961451247,
+   "tonacja": "C#",
+   "zgodnosc": 0.95,
+   "pewny": true
+  },
+  {
+   "akord": "F#",
+   "od": 158.91736961451247,
+   "do": 159.75328798185942,
+   "tonacja": "C#",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "C#",
+   "od": 159.75328798185942,
+   "do": 161.42512471655328,
+   "tonacja": "C#",
+   "zgodnosc": 0.89,
+   "pewny": true
+  },
+  {
+   "akord": "Bbm",
+   "od": 161.42512471655328,
+   "do": 162.35392290249433,
+   "tonacja": "C#",
+   "zgodnosc": 0.92,
+   "pewny": true
+  },
+  {
+   "akord": "Ab",
+   "od": 162.35392290249433,
+   "do": 164.0257596371882,
+   "tonacja": "C#",
+   "zgodnosc": 0.82,
+   "pewny": true
+  },
+  {
+   "akord": "C#",
+   "od": 164.0257596371882,
+   "do": 167.36943310657597,
+   "tonacja": "C#",
+   "zgodnosc": 0.87,
+   "pewny": true
+  },
+  {
+   "akord": "F#",
+   "od": 167.36943310657597,
+   "do": 168.2053514739229,
+   "tonacja": "C#",
+   "zgodnosc": 0.9,
+   "pewny": true
+  },
+  {
+   "akord": "Ab",
+   "od": 168.2053514739229,
+   "do": 169.8771882086168,
+   "tonacja": "C#",
+   "zgodnosc": 0.76,
+   "pewny": false
+  },
+  {
+   "akord": "C#",
+   "od": 169.8771882086168,
+   "do": 174.98557823129252,
+   "tonacja": "C#",
+   "zgodnosc": 0.91,
+   "pewny": true
+  },
+  {
+   "akord": "Bbm",
+   "od": 174.98557823129252,
+   "do": 175.82149659863944,
+   "tonacja": "C#",
+   "zgodnosc": 0.94,
+   "pewny": true
+  },
+  {
+   "akord": "Ebm",
+   "od": 175.82149659863944,
+   "do": 176.6574149659864,
+   "tonacja": "C#",
+   "zgodnosc": 0.92,
+   "pewny": true
+  },
+  {
+   "akord": "Ab",
+   "od": 176.6574149659864,
+   "do": 177.49333333333334,
+   "tonacja": "C#",
+   "zgodnosc": 0.97,
+   "pewny": true
+  },
+  {
+   "akord": "C#",
+   "od": 177.49333333333334,
+   "do": 185.9453968253968,
+   "tonacja": "C#",
+   "zgodnosc": 0.93,
+   "pewny": true
+  },
+  {
+   "akord": "F#",
+   "od": 185.9453968253968,
+   "do": 186.78131519274376,
+   "tonacja": "C#",
+   "zgodnosc": 0.85,
+   "pewny": true
+  },
+  {
+   "akord": "C#",
+   "od": 186.78131519274376,
+   "do": 187.6172335600907,
+   "tonacja": "C#",
+   "zgodnosc": 0.95,
+   "pewny": true
+  },
+  {
+   "akord": "Bbm",
+   "od": 187.6172335600907,
+   "do": 189.38195011337868,
+   "tonacja": "C#",
+   "zgodnosc": 0.86,
+   "pewny": true
+  },
+  {
+   "akord": "Ab",
+   "od": 189.38195011337868,
+   "do": 190.21786848072563,
+   "tonacja": "C#",
+   "zgodnosc": 0.74,
+   "pewny": false
+  },
+  {
+   "akord": "C#",
+   "od": 190.21786848072563,
+   "do": 194.39746031746031,
+   "tonacja": "C#",
+   "zgodnosc": 0.9,
+   "pewny": true
+  },
+  {
+   "akord": "F#",
+   "od": 194.39746031746031,
+   "do": 195.23337868480726,
+   "tonacja": "C#",
+   "zgodnosc": 0.89,
+   "pewny": true
+  },
+  {
+   "akord": "Ab",
+   "od": 195.23337868480726,
+   "do": 199.32009070294785,
+   "tonacja": "C#",
+   "zgodnosc": 0.89,
+   "pewny": true
+  },
+  {
+   "akord": "C#",
+   "od": 199.32009070294785,
+   "do": 200.99192743764172,
+   "tonacja": "C#",
+   "zgodnosc": 0.97,
+   "pewny": true
+  },
+  {
+   "akord": "F#",
+   "od": 200.99192743764172,
+   "do": 201.82784580498867,
+   "tonacja": "C#",
+   "zgodnosc": 0.81,
+   "pewny": true
+  },
+  {
+   "akord": "C#",
+   "od": 201.82784580498867,
+   "do": 209.62975056689342,
+   "tonacja": "C#",
+   "zgodnosc": 0.74,
+   "pewny": false
+  }
+ ],
+ "wersy": [
+  {
+   "t": 8.41,
+   "tekst": "Żółta kaczko, co tam jesz?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 10.78,
+   "tekst": "Pewnie jakąś żółtą rzecz!",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "Am",
+    "D"
+   ],
+   "refren": true
+  },
+  {
+   "t": 13.62,
+   "tekst": "Żółta kaczko, zjadasz co?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 17.36,
+   "tekst": "Wszystko, co jest na żół-to!",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 21.04,
+   "tekst": "Kukurydzę! Się nie wstydzę. Wcina",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G"
+   ]
+  },
+  {
+   "t": 23.71,
+   "tekst": "żółte ziarna szybko, prosto z pola naprzeciwko.",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C"
+   ]
+  },
+  {
+   "t": 27.8,
+   "tekst": "Ananasa! Pełna klasa. Złote plastry",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C"
+   ]
+  },
+  {
+   "t": 31.09,
+   "tekst": "prosto z puszki zapełniają kacze brzuszki.",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "D"
+   ]
+  },
+  {
+   "t": 34.24,
+   "tekst": "Z jagieł kasza! Dobra nasza. W brzuchu",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G"
+   ]
+  },
+  {
+   "t": 38.32,
+   "tekst": "szybko napęcznieje. Kaczkę syci i ogrzeje.",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C"
+   ]
+  },
+  {
+   "t": 42.58,
+   "tekst": "Mirabelka! Radość wielka. Kiedy robi",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C"
+   ]
+  },
+  {
+   "t": 45.14,
+   "tekst": "się dojrzała spada z drzewa pyszna cała.",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G"
+   ]
+  },
+  {
+   "t": 48.3,
+   "tekst": "Żółte jabłka, żółtka jajka, żółta gruszka",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "G",
+    "A?"
+   ]
+  },
+  {
+   "t": 53.5,
+   "tekst": "Wszystko leci wprost do brzuszka",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "D?",
+    "G"
+   ]
+  },
+  {
+   "t": 57.9,
+   "tekst": "Żółta kaczko, co tam jesz?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 60.6,
+   "tekst": "Pewnie jakąś żółtą rzecz!",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "Am",
+    "D"
+   ],
+   "refren": true
+  },
+  {
+   "t": 63.5,
+   "tekst": "Żółta kaczko, zjadasz co?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 67.2,
+   "tekst": "Wszystko, co jest na żół-to!",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 70.06,
+   "tekst": "Kaczka zjadła drugie danie i kolację i śniadanie",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G"
+   ]
+  },
+  {
+   "t": 73.8,
+   "tekst": "Czas na deser, zje go mało, żeby w brzuchu nie bolało",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "D"
+   ]
+  },
+  {
+   "t": 77.1,
+   "tekst": "Może miodu? Zje go z głodu. Hyc łyżeczka do dziubeczka.",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G"
+   ]
+  },
+  {
+   "t": 80.62,
+   "tekst": "Naleśniki z dobrym dżemem. Później rurka z żółtym kremem.",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "D?"
+   ]
+  },
+  {
+   "t": 83.92,
+   "tekst": "Popcorn, chałwa, miękkie masło, frytki, lody - słodkie ciasto.",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "G",
+    "D?"
+   ]
+  },
+  {
+   "t": 87.77,
+   "tekst": "Trzy biszkopty, pączek z lukrem, budyń, z kukurydzy chrupki",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "D?",
+    "G",
+    "C"
+   ]
+  },
+  {
+   "t": 91.16,
+   "tekst": "Rety, nic już nie zostało…",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "G?"
+   ]
+  },
+  {
+   "t": 95.84,
+   "tekst": "Kaczko, miałaś ich zjeść mało...",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G?"
+   ]
+  },
+  {
+   "t": 98.4,
+   "tekst": "Żółta kaczko, co tam jesz?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 102.92,
+   "tekst": "Pewnie jakąś żółtą rzecz!",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "Am",
+    "D"
+   ],
+   "refren": true
+  },
+  {
+   "t": 105.74,
+   "tekst": "Żółta kaczko, zjadasz co?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 109.56,
+   "tekst": "Wszystko, co jest na żół-to!",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 112.83,
+   "tekst": "Dziób szeroko jest otwarty, bo głód kaczki to nie żarty",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C?",
+    "G",
+    "D?",
+    "G?",
+    "Em?",
+    "C?"
+   ]
+  },
+  {
+   "t": 120.15,
+   "tekst": "Zjadła wszystkie swe desery, teraz chodzi na spacery",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C?",
+    "G",
+    "Am",
+    "D?"
+   ]
+  },
+  {
+   "t": 125.58,
+   "tekst": "I o żółty prosi chleb... Żółty chleb?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "D?",
+    "C",
+    "G",
+    "D"
+   ]
+  },
+  {
+   "t": 130.58,
+   "tekst": "Na pewno nie",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "D"
+   ]
+  },
+  {
+   "t": 133.12,
+   "tekst": "Kaczka chleba jeść nie może, choćby w żółtym był kolorze",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "C",
+    "G",
+    "D",
+    "G"
+   ]
+  },
+  {
+   "t": 139.32,
+   "tekst": "A czy wiecie, czemu kaczka zjada tylko żółte rzeczy?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "C",
+    "G?",
+    "F#m?",
+    "G"
+   ]
+  },
+  {
+   "t": 148.2,
+   "tekst": "Czemu tylko kolor słońca i cebuli głód jej leczy?",
+   "klucz": "C",
+   "kapo": 5,
+   "akordy": [
+    "G",
+    "A",
+    "D"
+   ]
+  },
+  {
+   "t": 154.6,
+   "tekst": "No bo przeczytała gdzieś",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "C#",
+    "D",
+    "G"
+   ]
+  },
+  {
+   "t": 158.15,
+   "tekst": "że się stajesz tym, co jesz",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ]
+  },
+  {
+   "t": 161.68,
+   "tekst": "Więc by mogła żółtą być",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "Em",
+    "D",
+    "G"
+   ]
+  },
+  {
+   "t": 164.73,
+   "tekst": "Je na żółto - więcej nic!",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "C"
+   ]
+  },
+  {
+   "t": 168.0,
+   "tekst": "Żółta kaczko, co tam jesz?",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 172.33,
+   "tekst": "Pewnie jakąś żółtą rzecz!",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "Am",
+    "D"
+   ],
+   "refren": true
+  },
+  {
+   "t": 174.82,
+   "tekst": "Żółta kaczko, zjadasz co?",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 178.54,
+   "tekst": "Wszystko, co jest na żół-to!",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 181.62,
+   "tekst": "Żółta kaczko, co tam jesz?",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 185.14,
+   "tekst": "Pewnie jakąś żółtą rzecz!",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "Am",
+    "D"
+   ],
+   "refren": true
+  },
+  {
+   "t": 189.85,
+   "tekst": "Żółta kaczko, zjadasz co?",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "G",
+    "C",
+    "G"
+   ],
+   "refren": true
+  },
+  {
+   "t": 194.56,
+   "tekst": "Wszystko, co jest na żół-to!",
+   "klucz": "C#",
+   "kapo": 6,
+   "akordy": [
+    "C",
+    "G"
+   ],
+   "refren": true
+  }
+ ]
+}
